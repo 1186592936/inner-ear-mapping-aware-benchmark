@@ -1,0 +1,2 @@
+model,n_source,n_target,n_common_genes,accuracy,balanced_accuracy,macro_f1,vae_epochs,scanvi_epochs,elapsed_s
+scANVI_B_source_to_external_Luca,1523,5447,15188,0.9634661281439324,0.8421251906992676,0.8803347328373634,130,21,723.6997368335724

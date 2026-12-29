@@ -1,0 +1,7 @@
+official_sample_id,donor_proxy_id,age,sex,side,hearing_balance_assessment,treatment,condition_group,biological_replicate,gsm,raw_sample,biosample,srx,unique_reconciled_cells,in_label_transfer_analysis
+scCtrl-1,donor_proxy:scCtrl-1,50,M,R,"No dizziness, R tinnitus",24 h Control,Control,1,GSM7805922,GSM7805922_control_1,SAMN37546078,SRX21895065,2031,True
+scCtrl-2,donor_proxy:scCtrl-2,61,M,L,High-frequency HL progressive (L no hearing). No vesibular disorders,24 h Control,Control,2,GSM7805923,GSM7805923_control_2,SAMN37546077,SRX21895066,0,False
+scGent-1,donor_proxy:scGent-1,56,M,L,L SNHL. Mild imbalance and dizziness,24 h Gentamicin,Treated,1,GSM7805924,GSM7805924_treated_1,SAMN37546076,SRX21895067,0,False
+scGent-2,donor_proxy:scGent-2,46,F,L,"L HL. Dizziness, L chronic tinnitus",24 h Gentamicin,Treated,2,GSM7805925,GSM7805925_treated_2,SAMN37546075,SRX21895068,2302,True
+scUntr-1,donor_proxy:scUntr-1,39,M,L,L mild to moderate high-frequency SNHL. No vestibular disorders,None,Time0,1,GSM7805920,GSM7805920_time0_1,SAMN37546080,SRX21895063,0,False
+scUntr-2,donor_proxy:scUntr-2,46,F,L,"Slight subjective HL. Mild imbalance, tinnitus",None,Time0,2,GSM7805921,GSM7805921_time0_2,SAMN37546079,SRX21895064,958,True

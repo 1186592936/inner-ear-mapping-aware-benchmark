@@ -1,0 +1,9 @@
+model,group,visible_pct
+Geneformer_gc30M,hair_cells,91.02432065946137
+Geneformer_gc30M,nonhair_cells,91.18749663515688
+Geneformer_gc104M,hair_cells,91.16811795306076
+Geneformer_gc104M,nonhair_cells,91.2977486884308
+scGPT_whole_human,hair_cells,90.57734425995648
+scGPT_whole_human,nonhair_cells,91.3521404825125
+scGPT_census,hair_cells,90.16551915846696
+scGPT_census,nonhair_cells,91.16304271661532

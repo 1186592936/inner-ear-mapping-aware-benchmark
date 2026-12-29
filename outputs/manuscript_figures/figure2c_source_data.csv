@@ -1,0 +1,5 @@
+stage,n_cells,coarse_label,hair_subtype,n,fraction
+E14,5253,withheld_validation_AUROC__Hair_cell,,104,0.5096153846153846
+E16,7961,withheld_validation_AUROC__Hair_cell,,572,0.5922704984824351
+P1,14043,withheld_validation_AUROC__Hair_cell,,1055,0.9074906183907274
+P7,3377,withheld_validation_AUROC__Hair_cell,,245,0.9938436677352932

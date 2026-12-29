@@ -1,0 +1,2 @@
+model,n_source,n_target,n_common_genes,accuracy,balanced_accuracy,macro_f1,vae_epochs,scanvi_epochs,elapsed_s
+scANVI_B_Luca_to_GSE207817,5447,1523,15188,0.9757058437294813,0.9745452973720609,0.9755784468341171,95,21,731.3844237327576

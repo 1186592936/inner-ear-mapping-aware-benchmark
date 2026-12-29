@@ -1,0 +1,7 @@
+module,odds_ratio_hcop_single_mapping,or_lo95,or_hi95,p_value,n_genes,n_module_detected_ncbi_visible,covariates,q_value_bh
+mechanotransduction,0.6537792712766229,0.2571952204200868,1.661878999356437,0.3719456619114756,14902,19,log mean TPM and log gene length; biotype summarized separately,0.3719456619114756
+ihc_ohc_maturation,0.2916499242034607,0.1186720291697775,0.7167626515106961,0.0072350669651569,14902,20,log mean TPM and log gene length; biotype summarized separately,0.0144701339303139
+synapse_ion_channels,0.083223322474552,0.02334616844359,0.2966705830311497,0.0001262621049445,14902,19,log mean TPM and log gene length; biotype summarized separately,0.0007575726296671
+development_transcription,0.2467093947561311,0.1028467942996909,0.5918077065540528,0.0017183860225677,14902,21,log mean TPM and log gene length; biotype summarized separately,0.0051551580677032
+classic_hair_markers,0.4488062433950604,0.1227801294342022,1.640550837001119,0.2257301152809716,14902,10,log mean TPM and log gene length; biotype summarized separately,0.2708761383371659
+hereditary_deafness_panelapp,0.6222564739106989,0.3415152851518495,1.1337797637713711,0.1211916086606719,14902,47,log mean TPM and log gene length; biotype summarized separately,0.1817874129910079

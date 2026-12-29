@@ -1,0 +1,29 @@
+{
+  "hcop_rows_full_table": 68080,
+  "detected_genes": 20135,
+  "hcop_states": {
+    "single_hcop_human": 11486,
+    "multiple_hcop_human": 4869,
+    "no_hcop_human": 3780
+  },
+  "hcop_single_ncbi_single_shared": 10819,
+  "hcop_single_ncbi_single_ensembl_concordant": 10812,
+  "concordant_pct": 99.935,
+  "gorth_vs_hcop_crosstab": {
+    "multiple_hcop_human": {
+      "g_multiple": 223,
+      "g_none": 849,
+      "g_single": 3797
+    },
+    "no_hcop_human": {
+      "g_multiple": 5,
+      "g_none": 3703,
+      "g_single": 72
+    },
+    "single_hcop_human": {
+      "g_multiple": 15,
+      "g_none": 1971,
+      "g_single": 9500
+    }
+  }
+}

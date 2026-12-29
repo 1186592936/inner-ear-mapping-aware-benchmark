@@ -1,0 +1,20 @@
+{
+  "title": "inner-ear-map-audit: mapping-aware representability audit and label-transfer benchmark",
+  "description": "Software and frozen benchmark tables for mapping-aware representability auditing of inner-ear single-cell foundation models.",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "0.1.1",
+  "creators": [
+    {
+      "name": "Inner-ear foundation-model benchmark contributors"
+    }
+  ],
+  "keywords": [
+    "single-cell RNA sequencing",
+    "foundation models",
+    "inner ear",
+    "orthology",
+    "label transfer",
+    "benchmark"
+  ]
+}

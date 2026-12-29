@@ -1,0 +1,4 @@
+donor_proxy_id,official_sample_id,raw_sample,age,sex,side,condition_group,treatment,gsm,biosample,unique_reconciled_cells
+donor_proxy:scCtrl-1,scCtrl-1,GSM7805922_control_1,50,M,R,Control,24 h Control,GSM7805922,SAMN37546078,2031
+donor_proxy:scGent-2,scGent-2,GSM7805925_treated_2,46,F,L,Treated,24 h Gentamicin,GSM7805925,SAMN37546075,2302
+donor_proxy:scUntr-2,scUntr-2,GSM7805921_time0_2,46,F,L,Time0,,GSM7805921,SAMN37546079,958

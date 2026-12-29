@@ -1,0 +1,42 @@
+name: fetch-europepmc-supplements
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and validate Europe PMC supplementary archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p supplementary
+          curl --fail --location --retry 12 --retry-all-errors \
+            --connect-timeout 30 --max-time 3600 \
+            --output supplementary/PMC12764537_supplementaryFiles.zip \
+            "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12764537/supplementaryFiles"
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json, zipfile
+          p = Path("supplementary/PMC12764537_supplementaryFiles.zip")
+          assert zipfile.is_zipfile(p), "not a ZIP archive"
+          with zipfile.ZipFile(p) as z:
+              bad = z.testzip()
+              assert bad is None, f"CRC failure: {bad}"
+              members = [{"name": i.filename, "bytes": i.file_size} for i in z.infolist()]
+          sha = hashlib.sha256(p.read_bytes()).hexdigest()
+          Path("supplementary/manifest.json").write_text(
+              json.dumps({"bytes": p.stat().st_size, "sha256": sha, "members": members}, indent=2),
+              encoding="utf-8",
+          )
+          print(json.dumps({"bytes": p.stat().st_size, "sha256": sha, "members": members}, indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: europepmc-supplements-complete
+          path: supplementary
+          retention-days: 30

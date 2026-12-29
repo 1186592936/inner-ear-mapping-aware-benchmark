@@ -1,0 +1,121 @@
+{
+  "shape": [
+    1677,
+    37407
+  ],
+  "nnz": 4446703,
+  "integer": true,
+  "min": 1.0,
+  "max": 8811.0,
+  "samples": [
+    {
+      "sample": "Rod1",
+      "gsm": "GSM6319711_od1",
+      "raw_cells": 4450,
+      "selected_cells": 425
+    },
+    {
+      "sample": "Rod2",
+      "gsm": "GSM6319712_od2",
+      "raw_cells": 4327,
+      "selected_cells": 383
+    },
+    {
+      "sample": "vs1",
+      "gsm": "GSM6319713_vs1",
+      "raw_cells": 2783,
+      "selected_cells": 438
+    },
+    {
+      "sample": "vs2",
+      "gsm": "GSM6319714_vs2",
+      "raw_cells": 3415,
+      "selected_cells": 154
+    },
+    {
+      "sample": "Lod1",
+      "gsm": "GSM7795981_od3",
+      "raw_cells": 4044,
+      "selected_cells": 55
+    },
+    {
+      "sample": "Lod2",
+      "gsm": "GSM7795982_od4",
+      "raw_cells": 4718,
+      "selected_cells": 72
+    },
+    {
+      "sample": "vs3",
+      "gsm": "GSM7795983_vs3",
+      "raw_cells": 1496,
+      "selected_cells": 13
+    },
+    {
+      "sample": "vs4",
+      "gsm": "GSM7795984_vs4",
+      "raw_cells": 13322,
+      "selected_cells": 137
+    }
+  ],
+  "mapping": {
+    "Rod1": "GSM6319711_od1",
+    "Rod2": "GSM6319712_od2",
+    "vs1": "GSM6319713_vs1",
+    "vs2": "GSM6319714_vs2",
+    "Lod1": "GSM7795981_od3",
+    "Lod2": "GSM7795982_od4",
+    "vs3": "GSM7795983_vs3",
+    "vs4": "GSM7795984_vs4"
+  },
+  "sample_metadata": {
+    "Rod1": {
+      "individual": "Organ Donor #5",
+      "age": "59",
+      "sex": "female",
+      "site": "organ donor right ear replicate 1"
+    },
+    "Rod2": {
+      "individual": "Organ Donor #5",
+      "age": "59",
+      "sex": "female",
+      "site": "organ donor right ear replicate 2"
+    },
+    "vs1": {
+      "individual": "Patient #17",
+      "age": "35",
+      "sex": "male",
+      "site": "vestibular schwannoma left ear"
+    },
+    "vs2": {
+      "individual": "Patient #21",
+      "age": "42",
+      "sex": "male",
+      "site": "vestibular schwannoma right ear"
+    },
+    "Lod1": {
+      "individual": "Organ Donor #3",
+      "age": "",
+      "sex": "",
+      "site": "organ donor left ear replicate 1"
+    },
+    "Lod2": {
+      "individual": "Organ Donor #4",
+      "age": "",
+      "sex": "",
+      "site": "organ donor left ear replicate 2"
+    },
+    "vs3": {
+      "individual": "Patient #3",
+      "age": "",
+      "sex": "",
+      "site": "vestibular schwannoma vs3"
+    },
+    "vs4": {
+      "individual": "Patient #4",
+      "age": "",
+      "sex": "",
+      "site": "vestibular schwannoma vs4"
+    }
+  },
+  "note": "Exact 1,677 gEAR analysis cells reconstructed from deposited raw 10x UMI matrices."
+}

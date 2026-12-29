@@ -1,0 +1,62 @@
+{
+  "figures": [
+    {
+      "svg": "extended_data_1_conventional_baselines.svg",
+      "text_elements": 30
+    },
+    {
+      "svg": "extended_data_2_module_mapping_loss.svg",
+      "text_elements": 80
+    },
+    {
+      "svg": "extended_data_3_risk_calibration.svg",
+      "text_elements": 51
+    },
+    {
+      "svg": "extended_data_4_scale_stage_replication.svg",
+      "text_elements": 60
+    },
+    {
+      "svg": "extended_data_5_tissue_organoid_transfer.svg",
+      "text_elements": 38
+    },
+    {
+      "svg": "extended_data_6_independent_adult_utricle.svg",
+      "text_elements": 63
+    },
+    {
+      "svg": "extended_data_7_matched_pretraining.svg",
+      "text_elements": 62
+    },
+    {
+      "svg": "figure_1_mapping_architecture.svg",
+      "text_elements": 35
+    },
+    {
+      "svg": "figure_2_input_interventions.svg",
+      "text_elements": 84
+    },
+    {
+      "svg": "figure_3_transportability_envelope.svg",
+      "text_elements": 52
+    },
+    {
+      "svg": "figure_4_supervised_adaptation.svg",
+      "text_elements": 35
+    },
+    {
+      "svg": "figure_5_representability_correctness.svg",
+      "text_elements": 41
+    }
+  ],
+  "figure_count": 12,
+  "text_fills": {
+    "#000000": 552,
+    "#FFFFFF": 79
+  },
+  "text_families": {
+    "\"Arial\"": 631
+  },
+  "disallowed_text_styles": [],
+  "status": "PASS"
+}

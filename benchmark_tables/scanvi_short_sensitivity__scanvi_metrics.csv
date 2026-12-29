@@ -1,0 +1,4 @@
+model,scheme,train_test,n,accuracy,balanced_accuracy,macro_f1
+scanvi_unsupervised_target,cross_condition,both_directions,1677,0.6577221228384019,0.5656842105263158,0.5344054496477748
+scanvi_unsupervised_target,leave_one_sample,combined,1677,0.7334525939177102,0.6857352539101764,0.6967194895534427
+scanvi_unsupervised_target,stratified5,combined,1677,0.6654740608228981,0.5973728639781271,0.5944174546792805

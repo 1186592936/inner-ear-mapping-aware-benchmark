@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "backend": "r-svglite-patchwork-probe",
+  "figure": {
+    "width_pt": 465.12,
+    "height_pt": 177.84
+  },
+  "panels": [
+    {
+      "id": "a",
+      "bbox_pt": [70.56, 48.09, 215.94, 153.2],
+      "grid_id": "r-svg-probe",
+      "row_start": 0,
+      "row_stop": 1,
+      "col_start": 0,
+      "col_stop": 1
+    },
+    {
+      "id": "b",
+      "bbox_pt": [228.16, 48.09, 337.79, 153.2],
+      "grid_id": "r-svg-probe",
+      "row_start": 0,
+      "row_stop": 1,
+      "col_start": 1,
+      "col_stop": 2
+    },
+    {
+      "id": "c",
+      "bbox_pt": [349.51, 48.09, 459.14, 153.2],
+      "grid_id": "r-svg-probe",
+      "row_start": 0,
+      "row_stop": 1,
+      "col_start": 2,
+      "col_stop": 3
+    }
+  ],
+  "exemptions": [
+    {
+      "panels": ["b", "c"],
+      "checks": "panel-width",
+      "reason": "Panel a retains model names; panels b and c use shared row categories with compact labels."
+    }
+  ],
+  "row_groups": [
+    ["a", "b", "c"]
+  ]
+}

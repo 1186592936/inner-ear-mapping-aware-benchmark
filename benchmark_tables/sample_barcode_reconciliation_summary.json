@@ -1,0 +1,44 @@
+{
+  "raw_sample_cell_counts": {
+    "GSM7805920_time0_1": 158,
+    "GSM7805921_time0_2": 967,
+    "GSM7805922_control_1": 2033,
+    "GSM7805923_control_2": 689,
+    "GSM7805924_treated_1": 283,
+    "GSM7805925_treated_2": 2670
+  },
+  "match_type_counts": {
+    "unique": 5291,
+    "none": 154,
+    "multiple": 2
+  },
+  "sample_counts": {
+    "GSM7805925_treated_2": 2302,
+    "GSM7805922_control_1": 2031,
+    "GSM7805921_time0_2": 958,
+    "unresolved": 156
+  },
+  "condition_by_sample": {
+    "GSM7805921_time0_2": {
+      "Control": 0,
+      "Time0": 958,
+      "Treated": 0
+    },
+    "GSM7805922_control_1": {
+      "Control": 2031,
+      "Time0": 0,
+      "Treated": 0
+    },
+    "GSM7805925_treated_2": {
+      "Control": 1,
+      "Time0": 0,
+      "Treated": 2301
+    },
+    "unresolved": {
+      "Control": 107,
+      "Time0": 26,
+      "Treated": 23
+    }
+  },
+  "note": "Unique barcode membership is retained. Unresolved or multi-sample cells are not assigned to a donor for held-out inference."
+}

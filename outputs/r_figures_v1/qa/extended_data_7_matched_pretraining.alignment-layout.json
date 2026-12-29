@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "backend": "r-svglite-patchwork-probe",
+  "figure": {
+    "width_pt": 465.12,
+    "height_pt": 347.04
+  },
+  "panels": [
+    {
+      "id": "a",
+      "bbox_pt": [33.26, 215.68, 193.19, 310.9],
+      "grid_id": "r-svg-probe",
+      "row_start": 0,
+      "row_stop": 1,
+      "col_start": 0,
+      "col_stop": 1
+    },
+    {
+      "id": "b",
+      "bbox_pt": [299.21, 215.68, 459.14, 310.9],
+      "grid_id": "r-svg-probe",
+      "row_start": 0,
+      "row_stop": 1,
+      "col_start": 1,
+      "col_stop": 2
+    },
+    {
+      "id": "c",
+      "bbox_pt": [33.26, 20.46, 193.19, 115.68],
+      "grid_id": "r-svg-probe",
+      "row_start": 1,
+      "row_stop": 2,
+      "col_start": 0,
+      "col_stop": 1
+    },
+    {
+      "id": "d",
+      "bbox_pt": [299.21, 20.46, 459.14, 115.68],
+      "grid_id": "r-svg-probe",
+      "row_start": 1,
+      "row_stop": 2,
+      "col_start": 1,
+      "col_stop": 2
+    }
+  ],
+  "exemptions": [],
+  "row_groups": [
+    ["a", "b"],
+    ["c", "d"]
+  ],
+  "column_groups": [
+    ["a", "c"],
+    ["b", "d"]
+  ]
+}

@@ -1,0 +1,5 @@
+foundation_model,baseline,scheme,direction,n_cells,delta_foundation_minus_baseline,delta_lo95,delta_hi95,bootstrap_p_two_sided,bootstrap_unit,n_boot,q_value_bh
+Geneformer_V2_104M,hvg2000_logreg,stratified5,all,1677,-0.0510073780708455,-0.0659043735676089,-0.0358479614812432,0.0,cell_stratified,2000,0.0
+Geneformer_V2_104M,hvg2000_logreg,leave_one_sample,all,1677,-0.0723366772546338,-0.0912588678975918,-0.0487800599572705,0.0,sample_cluster,2000,0.0
+Geneformer_V2_104M,hvg2000_logreg,cross_condition,od_to_vs,742,-0.1591382113821137,-0.2404545454545456,-0.1219186098454392,0.0,sample_cluster,2000,0.0
+Geneformer_V2_104M,hvg2000_logreg,cross_condition,vs_to_od,935,-0.2053703703703702,-0.374297881179892,-0.1874376171008075,0.0,sample_cluster,2000,0.0

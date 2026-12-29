@@ -1,0 +1,3 @@
+scheme,n_test,accuracy,balanced_accuracy,macro_f1,model,train_test
+cross_domain,2081,0.7408203572406318,0.763117338715775,0.7495364586305874,scanvi_human_transfer_B,both_directions
+leave_one_sample,2081,0.9112341192917908,0.9032915804218656,0.8580805422540093,scanvi_human_transfer_B,GroupKFold_7_samples

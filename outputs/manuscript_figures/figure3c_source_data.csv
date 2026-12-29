@@ -1,0 +1,15 @@
+model,scope,scheme,classifier,label,precision,recall,f1,support
+Geneformer_V2_104M,human,all_random5,logreg_balanced,Hair cells,0.9956709956709956,0.9787234042553192,0.9871244635193132,235
+Geneformer_V2_104M,human,tissue_random5,logreg_balanced,Hair cells,1.0,0.99,0.9949748743718592,200
+Geneformer_V2_104M,human,tissue_leave_sample,logreg_balanced,Hair cells,0.9898477157360406,0.975,0.982367758186398,200
+Geneformer_V2_104M,human,organoid_random5,logreg_balanced,Hair cells,0.9714285714285714,0.9714285714285714,0.9714285714285714,35
+Geneformer_V2_104M,human,organoid_leave_sample,logreg_balanced,Hair cells,0.9714285714285714,0.9714285714285714,0.9714285714285714,35
+Geneformer_V2_104M,human,tissue_to_organoid,logreg_balanced,Hair cells,0.90625,0.8285714285714286,0.8656716417910447,35
+Geneformer_V2_104M,human,organoid_to_tissue,logreg_balanced,Hair cells,0.9371980676328504,0.97,0.9533169533169532,200
+scGPT_whole_human,human,all_random5,logreg_balanced,Hair cells,1.0,0.9744680851063828,0.9870689655172412,235
+scGPT_whole_human,human,tissue_random5,logreg_balanced,Hair cells,1.0,0.975,0.9873417721518988,200
+scGPT_whole_human,human,tissue_leave_sample,logreg_balanced,Hair cells,0.9896373056994818,0.955,0.9720101781170484,200
+scGPT_whole_human,human,organoid_random5,logreg_balanced,Hair cells,1.0,0.9714285714285714,0.9855072463768116,35
+scGPT_whole_human,human,organoid_leave_sample,logreg_balanced,Hair cells,0.9714285714285714,0.9714285714285714,0.9714285714285714,35
+scGPT_whole_human,human,tissue_to_organoid,logreg_balanced,Hair cells,1.0,0.4857142857142857,0.6538461538461539,35
+scGPT_whole_human,human,organoid_to_tissue,logreg_balanced,Hair cells,0.75390625,0.965,0.8464912280701754,200

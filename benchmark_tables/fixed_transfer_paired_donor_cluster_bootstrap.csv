@@ -1,0 +1,13 @@
+representation,estimand,model_first,model_second,delta_balanced_accuracy,paired_cluster_bootstrap_lo95,paired_cluster_bootstrap_hi95,n_donor_bootstrap
+processed_gEAR_reconciled,fixed_source_to_target,Geneformer,HVG2000_logistic,0.011730766470675391,-0.0013011510967507744,0.15625,20000
+processed_gEAR_reconciled,fixed_source_to_target,Geneformer,scANVI_B,-0.02830956401927065,-0.12037444933920716,0.006524463332243657,20000
+processed_gEAR_reconciled,fixed_source_to_target,Geneformer,scGPT,0.008550972859445949,0.0034759189669435475,0.0625,20000
+processed_gEAR_reconciled,fixed_source_to_target,HVG2000_logistic,scANVI_B,-0.04004033048994604,-0.27662444933920716,0.0005720823798627261,20000
+processed_gEAR_reconciled,fixed_source_to_target,HVG2000_logistic,scGPT,-0.0031797936112294423,-0.09375,0.004777070063694322,20000
+processed_gEAR_reconciled,fixed_source_to_target,scANVI_B,scGPT,0.0368605368787166,0.0011441647597254523,0.18287444933920716,20000
+raw_UMI,fixed_source_to_target,Geneformer,HVG2000_logistic,-0.015013419575836129,-0.046875,-0.005952380952381042,20000
+raw_UMI,fixed_source_to_target,Geneformer,scANVI_B,-0.04922353042488148,-0.11063493947746217,0.020433051269288183,20000
+raw_UMI,fixed_source_to_target,Geneformer,scGPT,-0.04042043220124103,-0.04555341409691627,-0.021521194290073042,20000
+raw_UMI,fixed_source_to_target,HVG2000_logistic,scANVI_B,-0.03421011084904535,-0.09659493487752668,0.03293305126928814,20000
+raw_UMI,fixed_source_to_target,HVG2000_logistic,scGPT,-0.0254070126254049,-0.030973516984519667,0.001321585903083733,20000
+raw_UMI,fixed_source_to_target,scANVI_B,scGPT,0.008803098223640449,-0.04619089099054252,0.06562141789300702,20000

@@ -1,0 +1,179 @@
+{
+  "dataset": "Luca et al., Nature Communications, GSE244055",
+  "official_supplement_obtained": true,
+  "official_supplement_source_zip": "C:\\Users\\11865\\Documents\\ChatGPT\\12241\\work\\data\\GSE244055\\supplementary\\EuropePMC_PMC12764537_complete.zip",
+  "official_supplement_source_sha256": "d3caa30211f00b7cdb7c2ad550b416dd1bc92e1ef9808e7b8538cfb7efa83405",
+  "official_patient_table_sha256": "e33cccfe5d57f9c3c730bb4a2952a8ca77f643109a37a104f627cdb81d52a0df",
+  "official_row_level_columns": [
+    "Experiment + Sample ID",
+    "Age",
+    "Sex",
+    "Side",
+    "Hearing and Balance Assessment",
+    "Treatment"
+  ],
+  "public_patient_identifier_present_in_official_table": false,
+  "public_donor_linkage_explicit_in_official_table": false,
+  "geo_characteristic_keys": [
+    "cell type",
+    "sex",
+    "time",
+    "treatment"
+  ],
+  "geo_biosample_rows": 6,
+  "geo_biosample_rows_with_donor_patient_individual_subject_attribute": 0,
+  "geo_biosample_records_match": true,
+  "operational_donor_proxy": "one official deposited sample ID per analyzed human specimen; donor_proxy_id is an analysis key, not a private patient identifier",
+  "included_donor_proxy_count": 3,
+  "included_donor_proxy_ids": [
+    "donor_proxy:scCtrl-1",
+    "donor_proxy:scGent-2",
+    "donor_proxy:scUntr-2"
+  ],
+  "included_sample_metadata": [
+    {
+      "official_sample_id": "scCtrl-1",
+      "donor_proxy_id": "donor_proxy:scCtrl-1",
+      "age": 50,
+      "sex": "M",
+      "side": "R",
+      "hearing_balance_assessment": "No dizziness, R tinnitus",
+      "treatment": "24 h Control",
+      "condition_group": "Control",
+      "biological_replicate": 1,
+      "gsm": "GSM7805922",
+      "raw_sample": "GSM7805922_control_1",
+      "biosample": "SAMN37546078",
+      "srx": "SRX21895065",
+      "unique_reconciled_cells": 2031,
+      "in_label_transfer_analysis": true
+    },
+    {
+      "official_sample_id": "scGent-2",
+      "donor_proxy_id": "donor_proxy:scGent-2",
+      "age": 46,
+      "sex": "F",
+      "side": "L",
+      "hearing_balance_assessment": "L HL. Dizziness, L chronic tinnitus",
+      "treatment": "24 h Gentamicin",
+      "condition_group": "Treated",
+      "biological_replicate": 2,
+      "gsm": "GSM7805925",
+      "raw_sample": "GSM7805925_treated_2",
+      "biosample": "SAMN37546075",
+      "srx": "SRX21895068",
+      "unique_reconciled_cells": 2302,
+      "in_label_transfer_analysis": true
+    },
+    {
+      "official_sample_id": "scUntr-2",
+      "donor_proxy_id": "donor_proxy:scUntr-2",
+      "age": 46,
+      "sex": "F",
+      "side": "L",
+      "hearing_balance_assessment": "Slight subjective HL. Mild imbalance, tinnitus",
+      "treatment": "None",
+      "condition_group": "Time0",
+      "biological_replicate": 2,
+      "gsm": "GSM7805921",
+      "raw_sample": "GSM7805921_time0_2",
+      "biosample": "SAMN37546079",
+      "srx": "SRX21895064",
+      "unique_reconciled_cells": 958,
+      "in_label_transfer_analysis": true
+    }
+  ],
+  "main_article_evidence": [
+    {
+      "phrase": "six for scRNA-seq",
+      "context": "we show transcriptional heterogeneity and damage-induced response by conducting bulk and scRNA-seq analyses on 12 patient-derived utricles, six for bulk analysis (control and gentamicin-treated; n = 3 per condition) and six for scRNA-seq (untreated, control, gentamicin-treated; n = 2 per condition); Supplementary Data 1a . Our study generates a single-cell atlas of the human utricle sensory epithelium, revealing, in addition to the already known two hair cell types, six types of supporting cells, leading to the discovery of SC-like cells. We also investigate the response to ototoxic damage, providing insight into the early transcriptional changes fo"
+    },
+    {
+      "phrase": "collected from an individual with vestibular schwannoma (scUntr-2",
+      "context": " (Fig. 1h ). Then, using the 10x Genomics Chromium system, we performed scRNA-seq and obtained 1,134 cells from one adult utricle sensory epithelium (a median of 31,163 reads per cell and a median of 991 genes per cell) collected from an individual with vestibular schwannoma (scUntr-2, Supplementary Data 1a ). After quality control (Supplementary Table 1 ), we profiled the transcriptome and heterogeneity of 967 cells. Unsupervised cell clustering yielded eight transcriptionally distinct clusters, which were visualized using UMAP (Unsupervised Uniform Manifold Approximation and Projection, Fig. 2a , Supplementary Fig. 6a ). We employed an additional dimensionality reduction method, SWNE (Similarit"
+    },
+    {
+      "phrase": "Six human utricle samples were processed for scRNA-seq",
+      "context": "hold of 0.05. Variance-stabilized counts were used for principal component analysis and sample-to-sample distance assessments to evaluate batch effects and sample separation. Sensory epithelia dissociation for scRNA-seq Six human utricle samples were processed for scRNA-seq, comprising two biological replicates per condition (untreated: n = 2; control: n = 2; gentamicin-treated: n = 2). Utricles were transferred with a mini perforated spoon (FST) in 1 mL cold DMEM/F-12 GlutaMAX TM (Thermo Fisher Scientific, 10565042) supplemented with 10% FBS for a washing step. Sensory epithelia were delaminated using fine Dumont Forceps (FST) and a 1 mL syringe/30 G 1/2’’ needle in a clean sylgard-co"
+    },
+    {
+      "phrase": "We enrolled 46 patients",
+      "context": " conditions, establishing a foundation for regenerative research and potential therapies to ameliorate inner ear diseases, including hearing loss and balance disorders. Methods Sample cohort, collections, and dissection We enrolled 46 patients (21 to 75 y.o.) for this study. Patient cohort includes 57% (26/46) females (average age of 43.4 years) and 43% (20/46) males (average age of 48.6 years); Supplementary Data 1a . Samples ID, age, sex, affected side, and clinical information regarding hearing and vestibular symptoms were reported (Supplementary Data 1a ). Utricles were collected from individuals with vestibular schwannomas undergoing surgical tumour "
+    }
+  ],
+  "peer_review_evidence": [
+    {
+      "page": 14,
+      "phrase": "two additional patient-derived utricles",
+      "context": "helium (see Fig. 1b), at the time of this study, performing bulk and single-cell RNA sequencing in the same sample donor was not feasible with the technologies available as the cell input/output will be very low. Therefore, for the scRNA-seq analysis, we used two additional patient-derived utricles of similar ages, one for each condition (control and treated), and performed differential expression analysis. Among the differentially expressed genes, we found SLPI to be significantly downregulated in both bulk and single-cell datasets. We validated this outcome via in situ hybridization (RNAscope, n=5). Please see Figs. 7g,g’ and the answer to Line 330 below. 4. The authors state “…..potentially initiate a regenerative response via an early- responding supporting cell population…” (p2 and similar statements el"
+    },
+    {
+      "page": 20,
+      "phrase": "do not originate from the same individual",
+      "context": "n the results of the bulk and scRNASeq analyses after gentamycin treatment. We implemented bulk deconvolution methods Bisque and SCDC (Single Cell Differential Composition) to tackle this request. However, since our corresponding bulk and single- cell samples do not originate from the same individual (i.e., the bulk samples do not have a matched single-cell sample), both deconvolution methods were not effective. Due to the utricle size (see Fig. 1b), we could not perform both types of sequencing with the same vestibular organ. However, in both bulk and scRNA-seq datasets (differential expression analysis - control vs gentamicin-treated samples), we found modulation of immune response genes, matrix metalloproteinase genes (see Fig. 8e), and significant downregulation of the epithelial marker SLPI, validation an"
+    }
+  ],
+  "distinctness_audit": {
+    "scCtrl-1_vs_others": "Distinct on official age and sex: scCtrl-1 is 50/M, whereas scUntr-2 and scGent-2 are 46/F.",
+    "scUntr-2_vs_scGent-2": "Separate official patient-derived scRNA specimens with separate GEO/BioSample accessions, distinct recorded clinical descriptions and distinct time-0 versus 24-hour gentamicin treatment; both are recorded as left-side specimens. They cannot be the same left utricle split into the two reported biological conditions. They are treated as distinct operational donor proxies.",
+    "remaining_boundary": "No private medical-record number or explicit cross-experiment patient linkage table is public. No linkage to any other sample or cohort is inferred."
+  },
+  "claim_scope": "For the three samples with uniquely reconciled barcodes, leave-one-deposited-specimen-out is reported as operational leave-one-donor-proxy-out. The public files do not support a broader claim about private donor identifiers or donors outside these three samples.",
+  "provenance_files": [
+    {
+      "path": "work\\data\\GSE244055\\provenance\\BioSamples_GSM7805920-25.xml",
+      "bytes": 12520,
+      "sha256": "7f2e44020ace7c93846be37a780f7174d4254df48dd8ed9ce3bdfb5b2a9b963f"
+    },
+    {
+      "path": "work\\data\\GSE244055\\provenance\\GSE244055_efetch.txt",
+      "bytes": 960,
+      "sha256": "8e6649cdf046eb6ab9ae58121db7b0e4af558a058317055529bb3d2b31e71be5"
+    },
+    {
+      "path": "work\\data\\GSE244055\\provenance\\GSE244055_family.soft.gz",
+      "bytes": 4660,
+      "sha256": "fcc0e13c900c506c2b05c7efbc11118ffe63d4b51ad717807aa162712e7defae"
+    },
+    {
+      "path": "work\\data\\GSE244055\\provenance\\GSE244055_series_matrix.txt.gz",
+      "bytes": 990,
+      "sha256": "04b10f58e3f1340fc897c7057a0001c82ebd216d8ced1a96a2f05676b5d22494"
+    },
+    {
+      "path": "work\\data\\GSE244055\\provenance\\GSM7805920.txt",
+      "bytes": 4783,
+      "sha256": "d6791005ca2943e2e811a98003f45801231de1c86e3e3645dd11a21945073f1d"
+    },
+    {
+      "path": "work\\data\\GSE244055\\provenance\\GSM7805921.txt",
+      "bytes": 4793,
+      "sha256": "0e4ea0ca498ec46522e3cb07a7d5100e3fc73dbe74d9b9b6cd6ce093a2a679c6"
+    },
+    {
+      "path": "work\\data\\GSE244055\\provenance\\GSM7805922.txt",
+      "bytes": 5981,
+      "sha256": "cd4c53d406b3c4d72848d50989d17abb86ac275ae5f28b7e94af9b99faa806cb"
+    },
+    {
+      "path": "work\\data\\GSE244055\\provenance\\GSM7805923.txt",
+      "bytes": 5981,
+      "sha256": "00518aeb315c94c6981296da6d2f1ba306868f156c76d4774f0086f9adb9c2ae"
+    },
+    {
+      "path": "work\\data\\GSE244055\\provenance\\GSM7805924.txt",
+      "bytes": 5976,
+      "sha256": "69752ac649869ae4c6ac9b1ada2e5fc226b418c294483fd0ac897149e74f52e4"
+    },
+    {
+      "path": "work\\data\\GSE244055\\provenance\\GSM7805925.txt",
+      "bytes": 5978,
+      "sha256": "6612cd01ffbbc567e3939b958702ccec803d6c8980feb74a5998272206352aff"
+    },
+    {
+      "path": "work\\data\\GSE244055\\provenance\\SRA_runinfo.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

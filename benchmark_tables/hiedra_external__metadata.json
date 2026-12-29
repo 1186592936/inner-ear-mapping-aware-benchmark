@@ -1,0 +1,36 @@
+{
+  "source": "work\\wp3\\human_fetal_vestibular_HIEDRA_eb81d6ce.h5ad",
+  "source_bytes": 1209932360,
+  "source_sha256": "256601e827d4b867e9e80bf0df5207b58ebdc78268f9fe02ecb6e4ce4a65adf9",
+  "source_full_shape": [
+    55940,
+    20861
+  ],
+  "analysis_subset_shape": [
+    2692,
+    20861
+  ],
+  "nnz": 5491902,
+  "selection": "Author Annotation in Vestibular hair cells, Vestibular otolith supporting cells, Vestibular ampulla supporting cells",
+  "coarse_labels": {
+    "Supporting": 2147,
+    "Hair": 545
+  },
+  "fetal_age": {
+    "11_0": 604,
+    "11_5": 525,
+    "10_0": 368,
+    "8_4": 346,
+    "12_1": 346,
+    "9_2": 340,
+    "7_5": 132,
+    "7_1": 27,
+    "15_1": 4
+  },
+  "annotation": {
+    "Vestibular otolith supporting cells": 1284,
+    "Vestibular ampulla supporting cells": 863,
+    "Vestibular hair cells": 545
+  },
+  "x_preprocess": "expm1 back-transform of sparse stored values"
+}

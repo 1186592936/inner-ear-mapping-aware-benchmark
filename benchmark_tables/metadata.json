@@ -1,0 +1,50 @@
+{
+  "source": "work\\wp3\\human_utricle_luca_dabdoub_integrated_425abe1b.h5ad",
+  "source_sha256": "7364eb5912730939f72948a3433313054879759acffff7e082baf69ee13cc201",
+  "shape": [
+    5447,
+    16777
+  ],
+  "nnz": 3449653,
+  "x_preprocess": "expm1 back-transform of stored log1p-normalized values",
+  "x_min": 1.0,
+  "x_max": 333.0,
+  "author_celltypes": {
+    "SC-1": 1097,
+    "SC-2": 939,
+    "SC-3": 730,
+    "SC-4": 596,
+    "SC-5": 481,
+    "Type2-HC": 293,
+    "SC-7": 280,
+    "SC-6": 280,
+    "Type1-HC": 218,
+    "SC-8": 185,
+    "SCLC": 162,
+    "ERSC": 103,
+    "SC-9": 63,
+    "SC-10": 20
+  },
+  "coarse_labels": {
+    "Supporting": 4936,
+    "Hair": 511
+  },
+  "groups": {
+    "Treated": 2324,
+    "Control": 2139,
+    "Time0": 984
+  },
+  "group_by_coarse": {
+    "Hair": {
+      "Control": 390,
+      "Time0": 87,
+      "Treated": 34
+    },
+    "Supporting": {
+      "Control": 1749,
+      "Time0": 897,
+      "Treated": 2290
+    }
+  },
+  "sample_hierarchy_note": "The gEAR merged obs provides group (Time0/Control/Treated) but no private patient identifier. The separately audited official supplement, transparent peer-review file and GEO primary-sample records support an operational one-specimen/one-donor-proxy mapping for the three uniquely reconciled labeled specimens."
+}

@@ -1,0 +1,18 @@
+{
+  "shape": [
+    5291,
+    16770
+  ],
+  "nnz": 4584635,
+  "integer": true,
+  "samples": {
+    "GSM7805925_treated_2": 2302,
+    "GSM7805922_control_1": 2031,
+    "GSM7805921_time0_2": 958
+  },
+  "coarse_labels": {
+    "Supporting": 4861,
+    "Hair": 430
+  },
+  "note": "5,291 cells with unique barcode matches to deposited raw-count samples; unresolved cells excluded"
+}

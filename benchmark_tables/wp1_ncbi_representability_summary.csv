@@ -1,0 +1,17 @@
+model,category,n_genes,pct
+Geneformer_gc30M,A_no_human_ortholog,4166,20.69
+Geneformer_gc30M,D_single_ortholog_visible,14794,73.474
+Geneformer_gc30M,C_single_ortholog_outside_vocab,108,0.536
+Geneformer_gc30M,A0_mouse_symbol_unresolved,1067,5.299
+Geneformer_gc104M,A_no_human_ortholog,4166,20.69
+Geneformer_gc104M,D_single_ortholog_visible,14857,73.787
+Geneformer_gc104M,A0_mouse_symbol_unresolved,1067,5.299
+Geneformer_gc104M,C_single_ortholog_outside_vocab,45,0.223
+scGPT_whole_human,A_no_human_ortholog,4166,20.69
+scGPT_whole_human,D_single_ortholog_visible,14710,73.057
+scGPT_whole_human,C_single_ortholog_outside_vocab,192,0.954
+scGPT_whole_human,A0_mouse_symbol_unresolved,1067,5.299
+scGPT_census,A_no_human_ortholog,4166,20.69
+scGPT_census,D_single_ortholog_visible,14631,72.665
+scGPT_census,C_single_ortholog_outside_vocab,271,1.346
+scGPT_census,A0_mouse_symbol_unresolved,1067,5.299

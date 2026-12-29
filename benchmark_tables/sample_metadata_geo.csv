@@ -1,0 +1,7 @@
+raw_sample,gsm,treatment_group,biological_replicate,sex,treatment,time,platform
+GSM7805920_time0_1,GSM7805920,Time0,1,Female,Time 0 (untreated),Day 0,GPL18573
+GSM7805921_time0_2,GSM7805921,Time0,2,Female,Time 0 (untreated),Day 0,GPL16791
+GSM7805922_control_1,GSM7805922,Control,1,Male,24h Control (distilled water),Day 1,GPL18573
+GSM7805923_control_2,GSM7805923,Control,2,Male,24h Control (distilled water),Day 1,GPL18573
+GSM7805924_treated_1,GSM7805924,Treated,1,Male,24h Gentamicin,Day 1,GPL24676
+GSM7805925_treated_2,GSM7805925,Treated,2,Female,24h Gentamicin,Day 1,GPL24676

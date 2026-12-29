@@ -1,0 +1,84 @@
+{
+  "software": "inner-ear-map-audit",
+  "version": "0.1.1",
+  "reporting_standard_version": "0.1.1",
+  "root": "C:\\Users\\11865\\Documents\\ChatGPT\\12241",
+  "files_present": {
+    "mapping_ncbi_gene_level.csv": true,
+    "mapping_ncbi_expression_weighted.csv": true,
+    "mapping_gse137299_stage.csv": true,
+    "module_mapping_summary.csv": true,
+    "biotype_mapping_summary.csv": true,
+    "adjusted_module_mapping.csv": true,
+    "foundation_human_utricle_metrics.csv": true,
+    "foundation_tissue_organoid_metrics.csv": true,
+    "native_full_finetune_runs.csv": true,
+    "conventional_baseline_metrics.csv": true,
+    "foundation_vs_baseline_paired.csv": true,
+    "sample_level_exact_signflip_tests.csv": true,
+    "scanvi_primary_metrics.csv": true,
+    "scanvi_vs_comparators_paired.csv": true,
+    "controlled_mapping_intervention_summary.csv": true,
+    "controlled_mapping_intervention_paired_deltas.csv": true,
+    "independent_adult_utricle_external_transfer.csv": true,
+    "independent_adult_utricle_leave_sample.csv": true,
+    "independent_fetal_vestibular_external_transfer.csv": true,
+    "reverse_crosslab_transfer.csv": true,
+    "transportability_envelope.csv": true,
+    "official_sample_metadata.csv": true,
+    "official_metadata_audit.json": true,
+    "donor_proxy_cluster_registry.csv": true,
+    "fixed_transfer_donor_cluster_bootstrap.csv": true,
+    "fixed_transfer_paired_donor_cluster_bootstrap.csv": true,
+    "leave_one_donor_proxy_out_cluster_bootstrap.csv": true,
+    "leave_one_donor_proxy_out_per_donor_metrics.csv": true,
+    "matched_pretraining_ablation_metrics.csv": true,
+    "matched_pretraining_ablation_summary.csv": true,
+    "matched_pretraining_label_permutation_controls.csv": true,
+    "matched_pretraining_paired_contrasts.csv": true,
+    "matched_pretraining_permutation_summary.csv": true,
+    "matched_pretraining_embedding_geometry.csv": true,
+    "matched_pretraining_embedding_geometry_summary.csv": true,
+    "composite_risk_validation_metrics.csv": true
+  },
+  "required_fields": {
+    "visibility": [
+      "gene_level",
+      "expression_weighted",
+      "cell_type_or_domain_stratified"
+    ],
+    "mapping": [
+      "mapping_resource",
+      "mapping_policy"
+    ],
+    "evaluation": [
+      "split_type",
+      "source_domain",
+      "target_domain",
+      "prediction_unit",
+      "biological_unit"
+    ],
+    "adaptation": [
+      "zero_shot",
+      "frozen_head",
+      "native_full_parameter"
+    ]
+  },
+  "warnings": [
+    "Different mapping resources, policies or denominators are not interchangeable.",
+    "Cells are prediction units; samples/donors are biological units; seeds are computational repeats.",
+    "A visibility fraction is not a universal per-cell usability threshold.",
+    "Native-context and short-context training results must not be pooled.",
+    "Fixed-weight input perturbations identify sensitivity to the audited input construction, not the causal effect of pretraining.",
+    "Multiple-mapping policies estimate different scientific targets and are not data-cleaning errors.",
+    "Luca donor proxies are audited de-identified operational units for three specimens, not private medical-record identifiers or claims of linkage beyond those specimens.",
+    "The matched three-arm pretraining experiment is a miniature mechanism-controlled causal ablation, not a causal decomposition of Geneformer or scGPT pretraining."
+  ],
+  "primary_outcomes": [
+    "expression-weighted visibility",
+    "sample-held-out balanced accuracy",
+    "directed domain-transfer balanced accuracy",
+    "paired full-adaptation minus frozen-head balanced accuracy"
+  ],
+  "mission": "mapping-aware audit and supervised label-transfer benchmark"
+}
