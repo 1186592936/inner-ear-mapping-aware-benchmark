@@ -105,7 +105,7 @@ build_main_figures <- function() {
 
   fig1 <- (p1a | p1b | p1c) +
     plot_layout(widths = c(1.22, 0.92, 0.92), guides = "keep") +
-    plot_annotation(tag_levels = "a")
+    plot_annotation(tag_levels = "A")
   finish_figure(
     fig1, "figure_1_mapping_architecture", 6.46, 2.47,
     panel_ids = c("a", "b", "c"),
@@ -214,9 +214,9 @@ build_main_figures <- function() {
         plot.title = element_text(size = 7.1, hjust = 0.5)
       )
   }
-  p2a <- p2a + labs(tag = "a")
-  p2b <- make_trajectory("logreg_balanced") + labs(tag = "b")
-  p2c <- make_trajectory("knn5_cosine") + labs(tag = "c") + theme(legend.position = "none")
+  p2a <- p2a + labs(tag = "A")
+  p2b <- make_trajectory("logreg_balanced") + labs(tag = "B")
+  p2c <- make_trajectory("knn5_cosine") + labs(tag = "C") + theme(legend.position = "none")
 
   message("Combining Figure 2")
   fig2 <- patchwork::wrap_plots(p2a, p2b, p2c, ncol = 1)
@@ -272,6 +272,7 @@ build_main_figures <- function() {
       legend.position = "right",
       legend.key.width = unit(2.5, "mm")
     )
+  fig3 <- fig3 + labs(tag = "A")
   finish_figure(fig3, "figure_3_transportability_envelope", 6.46, 3.95)
 
   # Figure 4
@@ -351,7 +352,7 @@ build_main_figures <- function() {
 
   fig4 <- (p4a | p4b | p4c) +
     plot_layout(widths = c(1.12, 0.94, 0.94)) +
-    plot_annotation(tag_levels = "a")
+    plot_annotation(tag_levels = "A")
   finish_figure(
     fig4, "figure_4_supervised_adaptation", 6.46, 2.56,
     panel_ids = c("a", "b", "c"),
@@ -426,7 +427,7 @@ build_main_figures <- function() {
 
   fig5 <- (p5a | p5b | p5c) +
     plot_layout(widths = c(0.92, 0.92, 1.16)) +
-    plot_annotation(tag_levels = "a")
+    plot_annotation(tag_levels = "A")
   finish_figure(
     fig5, "figure_5_representability_correctness", 6.46, 2.51,
     panel_ids = c("a", "b", "c"),

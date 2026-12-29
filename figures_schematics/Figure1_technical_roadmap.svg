@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="106.4727mm" viewBox="0 0 1100 640">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="20.0" y="20.0" width="520.0" height="285.0" rx="8" fill="#F7F9FA" stroke="#6E7880" stroke-width="1.5"/>
+<text x="36.0" y="50.0" text-anchor="start" font-family="Arial" font-size="18.0" font-weight="700" fill="#000000">
+<tspan x="36.0" dy="0.0">A | Mapping and representability</tspan>
+</text>
+<rect x="560.0" y="20.0" width="520.0" height="285.0" rx="8" fill="#F7F9FA" stroke="#6E7880" stroke-width="1.5"/>
+<text x="576.0" y="50.0" text-anchor="start" font-family="Arial" font-size="18.0" font-weight="700" fill="#000000">
+<tspan x="576.0" dy="0.0">B | Transportability</tspan>
+</text>
+<rect x="20.0" y="330.0" width="520.0" height="290.0" rx="8" fill="#F7F9FA" stroke="#6E7880" stroke-width="1.5"/>
+<text x="36.0" y="360.0" text-anchor="start" font-family="Arial" font-size="18.0" font-weight="700" fill="#000000">
+<tspan x="36.0" dy="0.0">C | Supervision and adaptation</tspan>
+</text>
+<rect x="560.0" y="330.0" width="520.0" height="290.0" rx="8" fill="#F7F9FA" stroke="#6E7880" stroke-width="1.5"/>
+<text x="576.0" y="360.0" text-anchor="start" font-family="Arial" font-size="18.0" font-weight="700" fill="#000000">
+<tspan x="576.0" dy="0.0">D | Evaluation and reporting</tspan>
+</text>
+<polyline points="175.0,113.0 210.0,113.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="350.0,113.0 390.0,113.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="455.0,148.0 455.0,190.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="390.0,227.5 350.0,227.5" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="715.0,113.0 750.0,113.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="890.0,113.0 925.0,113.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="820.0,148.0 820.0,169.0 865.0,169.0 865.0,190.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="175.0,425.0 210.0,425.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="355.0,425.0 390.0,425.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="455.0,460.0 455.0,487.5 425.0,487.5 425.0,515.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="285.0,552.5 330.0,552.5" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="725.0,425.0 760.0,425.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="905.0,425.0 925.0,425.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<polyline points="832.5,460.0 832.5,487.5 887.5,487.5 887.5,515.0" fill="none" stroke="#3F4B52" stroke-width="2.1" stroke-linejoin="round"/>
+<rect x="45.0" y="78.0" width="130.0" height="70.0" rx="8" fill="#E7EEF0" stroke="#5F6B73" stroke-width="1.4"/>
+<text x="110.0" y="109.2" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="110.0" dy="0.0">1 | Input gene set</tspan>
+<tspan x="110.0" dy="17.1">Mouse detected genes</tspan>
+</text>
+<rect x="210.0" y="78.0" width="140.0" height="70.0" rx="8" fill="#E7EEF0" stroke="#5F6B73" stroke-width="1.4"/>
+<text x="280.0" y="109.2" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="280.0" dy="0.0">2 | Identifier resolution</tspan>
+<tspan x="280.0" dy="17.1">NCBI Gene | Ensembl</tspan>
+</text>
+<rect x="390.0" y="78.0" width="130.0" height="70.0" rx="8" fill="#E7EEF0" stroke="#5F6B73" stroke-width="1.4"/>
+<text x="455.0" y="109.2" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="455.0" dy="0.0">3 | Ortholog policy</tspan>
+<tspan x="455.0" dy="17.1">g:Orth | HCOP</tspan>
+</text>
+<rect x="390.0" y="190.0" width="130.0" height="75.0" rx="8" fill="#E7EEF0" stroke="#5F6B73" stroke-width="1.4"/>
+<text x="455.0" y="223.7" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="455.0" dy="0.0">4 | Vocabulary membership</tspan>
+<tspan x="455.0" dy="17.1">Geneformer | scGPT</tspan>
+</text>
+<rect x="185.0" y="190.0" width="165.0" height="75.0" rx="8" fill="#007C91" stroke="#005A6B" stroke-width="1.6"/>
+<text x="267.5" y="215.2" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="700" fill="#FFFFFF">
+<tspan x="267.5" dy="0.0">5 | Visibility audit</tspan>
+<tspan x="267.5" dy="17.1">Expression weighting</tspan>
+<tspan x="267.5" dy="17.1">Hair | non-hair | modules</tspan>
+</text>
+<rect x="585.0" y="78.0" width="130.0" height="70.0" rx="8" fill="#E7EEF0" stroke="#5F6B73" stroke-width="1.4"/>
+<text x="650.0" y="109.2" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="650.0" dy="0.0">Labeled source</tspan>
+<tspan x="650.0" dy="17.1">GSE207817</tspan>
+</text>
+<rect x="750.0" y="78.0" width="140.0" height="70.0" rx="8" fill="#E7EEF0" stroke="#5F6B73" stroke-width="1.4"/>
+<text x="820.0" y="109.2" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="820.0" dy="0.0">Frozen embeddings</tspan>
+<tspan x="820.0" dy="17.1">Geneformer | scGPT</tspan>
+</text>
+<rect x="925.0" y="78.0" width="130.0" height="70.0" rx="8" fill="#E7EEF0" stroke="#5F6B73" stroke-width="1.4"/>
+<text x="990.0" y="100.7" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="990.0" dy="0.0">Evaluation design</tspan>
+<tspan x="990.0" dy="17.1">Random | leave-sample</tspan>
+<tspan x="990.0" dy="17.1">Directed condition</tspan>
+</text>
+<rect x="750.0" y="190.0" width="230.0" height="75.0" rx="8" fill="#007C91" stroke="#005A6B" stroke-width="1.6"/>
+<text x="865.0" y="206.6" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="700" fill="#FFFFFF">
+<tspan x="865.0" dy="0.0">Independent domains</tspan>
+<tspan x="865.0" dy="17.1">Luca adult utricle</tspan>
+<tspan x="865.0" dy="17.1">HIEDRA fetal vestibule</tspan>
+<tspan x="865.0" dy="17.1">Tissue–organoid</tspan>
+</text>
+<rect x="45.0" y="390.0" width="130.0" height="70.0" rx="8" fill="#E7EEF0" stroke="#5F6B73" stroke-width="1.4"/>
+<text x="110.0" y="421.2" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="110.0" dy="0.0">Frozen native-context</tspan>
+<tspan x="110.0" dy="17.1">embeddings</tspan>
+</text>
+<rect x="210.0" y="390.0" width="145.0" height="70.0" rx="8" fill="#F9E6D6" stroke="#A95E28" stroke-width="1.4"/>
+<text x="282.5" y="421.2" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="282.5" dy="0.0">Label-budget head</tspan>
+<tspan x="282.5" dy="17.1">5–200 or all labels</tspan>
+</text>
+<rect x="390.0" y="390.0" width="130.0" height="70.0" rx="8" fill="#F9E6D6" stroke="#A95E28" stroke-width="1.4"/>
+<text x="455.0" y="421.2" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="455.0" dy="0.0">Native full adaptation</tspan>
+<tspan x="455.0" dy="17.1">4,096 | 1,200 tokens</tspan>
+</text>
+<rect x="65.0" y="515.0" width="220.0" height="75.0" rx="8" fill="#F9E6D6" stroke="#A95E28" stroke-width="1.4"/>
+<text x="175.0" y="548.7" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="175.0" dy="0.0">Matched miniature pretraining</tspan>
+<tspan x="175.0" dy="17.1">Random | real inner ear | shuffled</tspan>
+</text>
+<rect x="330.0" y="515.0" width="190.0" height="75.0" rx="8" fill="#007C91" stroke="#005A6B" stroke-width="1.6"/>
+<text x="425.0" y="540.2" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="700" fill="#FFFFFF">
+<tspan x="425.0" dy="0.0">Adaptation evidence</tspan>
+<tspan x="425.0" dy="17.1">Model-specific gains</tspan>
+<tspan x="425.0" dy="17.1">Context-dependent transfer</tspan>
+</text>
+<rect x="585.0" y="390.0" width="140.0" height="70.0" rx="8" fill="#E7EEF0" stroke="#5F6B73" stroke-width="1.4"/>
+<text x="655.0" y="412.7" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="655.0" dy="0.0">Conventional baselines</tspan>
+<tspan x="655.0" dy="17.1">HVG-logistic | KNN</tspan>
+<tspan x="655.0" dy="17.1">Marker score | scANVI</tspan>
+</text>
+<rect x="760.0" y="390.0" width="145.0" height="70.0" rx="8" fill="#E7EEF0" stroke="#5F6B73" stroke-width="1.4"/>
+<text x="832.5" y="412.7" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="832.5" dy="0.0">Fixed-input interventions</tspan>
+<tspan x="832.5" dy="17.1">Resource | policy</tspan>
+<tspan x="832.5" dy="17.1">Token | marker controls</tspan>
+</text>
+<rect x="925.0" y="390.0" width="130.0" height="70.0" rx="8" fill="#E7EEF0" stroke="#5F6B73" stroke-width="1.4"/>
+<text x="990.0" y="412.7" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="400" fill="#000000">
+<tspan x="990.0" dy="0.0">Paired statistics</tspan>
+<tspan x="990.0" dy="17.1">Bootstrap | permutation</tspan>
+<tspan x="990.0" dy="17.1">Cluster resampling</tspan>
+</text>
+<rect x="720.0" y="515.0" width="335.0" height="75.0" rx="8" fill="#007C91" stroke="#005A6B" stroke-width="1.6"/>
+<text x="887.5" y="540.2" text-anchor="middle" font-family="Arial" font-size="14.0" font-weight="700" fill="#FFFFFF">
+<tspan x="887.5" dy="0.0">Public audit deliverable</tspan>
+<tspan x="887.5" dy="17.1">Checksums | source data</tspan>
+<tspan x="887.5" dy="17.1">Reporting standard | code</tspan>
+</text>
+<polygon points="210.0,113.0 199.0,118.0 199.0,108.0" fill="#3F4B52"/>
+<polygon points="390.0,113.0 379.0,118.0 379.0,108.0" fill="#3F4B52"/>
+<polygon points="455.0,190.0 450.0,179.0 460.0,179.0" fill="#3F4B52"/>
+<polygon points="350.0,227.5 361.0,222.5 361.0,232.5" fill="#3F4B52"/>
+<polygon points="750.0,113.0 739.0,118.0 739.0,108.0" fill="#3F4B52"/>
+<polygon points="925.0,113.0 914.0,118.0 914.0,108.0" fill="#3F4B52"/>
+<polygon points="865.0,190.0 860.0,179.0 870.0,179.0" fill="#3F4B52"/>
+<polygon points="210.0,425.0 199.0,430.0 199.0,420.0" fill="#3F4B52"/>
+<polygon points="390.0,425.0 379.0,430.0 379.0,420.0" fill="#3F4B52"/>
+<polygon points="425.0,515.0 420.0,504.0 430.0,504.0" fill="#3F4B52"/>
+<polygon points="330.0,552.5 319.0,557.5 319.0,547.5" fill="#3F4B52"/>
+<polygon points="760.0,425.0 749.0,430.0 749.0,420.0" fill="#3F4B52"/>
+<polygon points="925.0,425.0 914.0,430.0 914.0,420.0" fill="#3F4B52"/>
+<polygon points="887.5,515.0 882.5,504.0 892.5,504.0" fill="#3F4B52"/>
+</svg>

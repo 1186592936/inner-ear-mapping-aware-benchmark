@@ -38,7 +38,7 @@
     },
     {
       "svg": "figure_3_transportability_envelope.svg",
-      "text_elements": 52
+      "text_elements": 53
     },
     {
       "svg": "figure_4_supervised_adaptation.svg",
@@ -51,11 +51,11 @@
   ],
   "figure_count": 12,
   "text_fills": {
-    "#000000": 552,
+    "#000000": 553,
     "#FFFFFF": 79
   },
   "text_families": {
-    "\"Arial\"": 631
+    "\"Arial\"": 632
   },
   "disallowed_text_styles": [],
   "status": "PASS"

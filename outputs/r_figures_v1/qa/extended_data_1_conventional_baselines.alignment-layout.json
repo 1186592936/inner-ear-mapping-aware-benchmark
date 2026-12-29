@@ -8,7 +8,7 @@
   "panels": [
     {
       "id": "a",
-      "bbox_pt": [26.57, 69.45, 226.37, 162.56],
+      "bbox_pt": [28.07, 69.45, 226.53, 162.56],
       "grid_id": "r-svg-probe",
       "row_start": 0,
       "row_stop": 1,
@@ -17,7 +17,7 @@
     },
     {
       "id": "b",
-      "bbox_pt": [285.4, 69.45, 459.14, 162.56],
+      "bbox_pt": [286.56, 69.45, 459.14, 162.56],
       "grid_id": "r-svg-probe",
       "row_start": 0,
       "row_stop": 1,

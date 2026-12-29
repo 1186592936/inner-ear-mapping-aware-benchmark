@@ -8,7 +8,7 @@
   "panels": [
     {
       "id": "a",
-      "bbox_pt": [70.56, 48.09, 215.94, 153.2],
+      "bbox_pt": [72.06, 48.09, 215.84, 153.2],
       "grid_id": "r-svg-probe",
       "row_start": 0,
       "row_stop": 1,
@@ -17,7 +17,7 @@
     },
     {
       "id": "b",
-      "bbox_pt": [228.16, 48.09, 337.79, 153.2],
+      "bbox_pt": [229.07, 48.09, 337.5, 153.2],
       "grid_id": "r-svg-probe",
       "row_start": 0,
       "row_stop": 1,
@@ -26,7 +26,7 @@
     },
     {
       "id": "c",
-      "bbox_pt": [349.51, 48.09, 459.14, 153.2],
+      "bbox_pt": [350.72, 48.09, 459.15, 153.2],
       "grid_id": "r-svg-probe",
       "row_start": 0,
       "row_stop": 1,

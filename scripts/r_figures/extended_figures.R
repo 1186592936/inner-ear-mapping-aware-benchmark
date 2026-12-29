@@ -82,7 +82,7 @@ build_extended_figures <- function() {
 
   fig_ed1 <- (pe1a | pe1b) +
     plot_layout(widths = c(1.15, 1)) +
-    plot_annotation(tag_levels = "a")
+    plot_annotation(tag_levels = "A")
   finish_figure(
     fig_ed1, "extended_data_1_conventional_baselines", 6.46, 2.60,
     panel_ids = c("a", "b"), row_groups = list(c("a", "b"))
@@ -189,9 +189,9 @@ build_extended_figures <- function() {
     guides(colour = guide_legend(nrow = 2, byrow = TRUE), fill = "none")
   message("ED2 panel c")
 
-  pe2a <- pe2a + labs(tag = "a")
-  pe2b <- pe2b + labs(tag = "b")
-  pe2c <- pe2c + labs(tag = "c")
+  pe2a <- pe2a + labs(tag = "A")
+  pe2b <- pe2b + labs(tag = "B")
+  pe2c <- pe2c + labs(tag = "C")
   fig_ed2 <- patchwork::wrap_plots(
     pe2a, pe2b, pe2c, design = "AA\nBC", heights = c(1.05, 1)
   )
@@ -271,7 +271,7 @@ build_extended_figures <- function() {
 
   fig_ed3 <- (pe3a | pe3b) +
     plot_layout(widths = c(1, 1.1)) +
-    plot_annotation(tag_levels = "a")
+    plot_annotation(tag_levels = "A")
   finish_figure(
     fig_ed3, "extended_data_3_risk_calibration", 6.46, 2.69,
     panel_ids = c("a", "b"), row_groups = list(c("a", "b")),
@@ -368,7 +368,7 @@ build_extended_figures <- function() {
 
   fig_ed4 <- (pe4a | pe4b | pe4c) +
     plot_layout(widths = c(1.05, 0.98, 0.92)) +
-    plot_annotation(tag_levels = "a")
+    plot_annotation(tag_levels = "A")
   finish_figure(
     fig_ed4, "extended_data_4_scale_stage_replication", 6.46, 2.56,
     panel_ids = c("a", "b", "c"),
@@ -459,7 +459,7 @@ build_extended_figures <- function() {
 
   fig_ed5 <- (pe5a | pe5b | pe5c) +
     plot_layout(widths = c(1.08, 1.02, 0.9)) +
-    plot_annotation(tag_levels = "a")
+    plot_annotation(tag_levels = "A")
   finish_figure(
     fig_ed5, "extended_data_5_tissue_organoid_transfer", 6.46, 2.56,
     panel_ids = c("a", "b", "c"),
@@ -554,7 +554,7 @@ build_extended_figures <- function() {
 
   fig_ed6 <- (pe6a | pe6b | pe6c) +
     plot_layout(widths = c(1.08, 1.03, 0.89)) +
-    plot_annotation(tag_levels = "a")
+    plot_annotation(tag_levels = "A")
   finish_figure(
     fig_ed6, "extended_data_6_independent_adult_utricle", 6.46, 2.69,
     panel_ids = c("a", "b", "c"),
@@ -679,10 +679,10 @@ build_extended_figures <- function() {
     labs(title = "Label-permutation specificity", x = "Balanced accuracy (%)", y = NULL) +
     theme_pub
 
-  pe7a <- pe7a + labs(tag = "a")
-  pe7b <- pe7b + labs(tag = "b")
-  pe7c <- pe7c + labs(tag = "c")
-  pe7d <- pe7d + labs(tag = "d")
+  pe7a <- pe7a + labs(tag = "A")
+  pe7b <- pe7b + labs(tag = "B")
+  pe7c <- pe7c + labs(tag = "C")
+  pe7d <- pe7d + labs(tag = "D")
   fig_ed7 <- patchwork::wrap_plots(pe7a, pe7b, pe7c, pe7d, ncol = 2, byrow = TRUE)
   finish_figure(
     fig_ed7, "extended_data_7_matched_pretraining", 6.46, 4.82,

@@ -7,6 +7,7 @@ Reproducible command-line report generator for the mapping-aware inner-ear singl
 Public code and aggregate-result repository: <https://github.com/1186592936/inner-ear-mapping-aware-benchmark>
 
 The repository contains analysis code, configuration, benchmark tables, checksums, reporting standards, R figure sources and aggregate figure exports. It excludes manuscript files, credentialed patient-level records and prediction caches.
+The `figures_schematics/` directory contains the editable draw.io sources and rendered previews for the technical roadmap and graphical abstract.
 
 ## One-line report generation
 
