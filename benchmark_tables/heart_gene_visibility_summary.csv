@@ -1,0 +1,15 @@
+dataset,model,full_transcriptome,category,n_genes,percent_genes
+heart,Geneformer_gc30M,True,visible,17238,64.65381441752307
+heart,Geneformer_gc30M,True,symbol_or_identifier_unresolved,6767,25.38069162103368
+heart,Geneformer_gc30M,True,resolved_outside_vocabulary,1950,7.3137799114845095
+heart,Geneformer_gc30M,True,mapped_without_model_identifier,707,2.6517140499587426
+heart,Geneformer_gc104M,True,visible,17202,64.51879078838797
+heart,Geneformer_gc104M,True,symbol_or_identifier_unresolved,6767,25.38069162103368
+heart,Geneformer_gc104M,True,resolved_outside_vocabulary,1986,7.4488035406196085
+heart,Geneformer_gc104M,True,mapped_without_model_identifier,707,2.6517140499587426
+heart,scGPT_whole_human,True,visible,19627,73.6141324731828
+heart,scGPT_whole_human,True,symbol_or_identifier_unresolved,6767,25.38069162103368
+heart,scGPT_whole_human,True,resolved_outside_vocabulary,268,1.0051759057835121
+heart,scGPT_census,True,visible,19413,72.81149201110195
+heart,scGPT_census,True,symbol_or_identifier_unresolved,6767,25.38069162103368
+heart,scGPT_census,True,resolved_outside_vocabulary,482,1.8078163678643762

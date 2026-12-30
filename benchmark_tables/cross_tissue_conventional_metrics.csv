@@ -1,0 +1,61 @@
+dataset,split_type,fold,method,input_space,n_train,n_test,n_common_classes,balanced_accuracy,macro_f1
+heart,random_stratified5,0,HVG-logistic,raw-count normalization and within-fold HVG,2798,700,10,0.9489502224694105,0.9545289325715075
+heart,random_stratified5,0,HVG-KNN,raw-count normalization and within-fold HVG,2798,700,10,0.8442922691879866,0.8484413862378153
+heart,random_stratified5,0,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2798,700,10,0.9496760289210233,0.9545683974102814
+heart,random_stratified5,1,HVG-logistic,raw-count normalization and within-fold HVG,2798,700,10,0.9618743047830923,0.9645876775526221
+heart,random_stratified5,1,HVG-KNN,raw-count normalization and within-fold HVG,2798,700,10,0.8632647385984427,0.8616172306029597
+heart,random_stratified5,1,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2798,700,10,0.9613501112347052,0.9632484285086168
+heart,random_stratified5,2,HVG-logistic,raw-count normalization and within-fold HVG,2798,700,10,0.9608467741935485,0.9634061924729245
+heart,random_stratified5,2,HVG-KNN,raw-count normalization and within-fold HVG,2798,700,10,0.8661679644048943,0.8692625328683583
+heart,random_stratified5,2,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2798,700,10,0.9585483870967743,0.9583396273135726
+heart,random_stratified5,3,HVG-logistic,raw-count normalization and within-fold HVG,2799,699,10,0.9504885057471265,0.9544725958887648
+heart,random_stratified5,3,HVG-KNN,raw-count normalization and within-fold HVG,2799,699,10,0.8701867816091955,0.8691123198965496
+heart,random_stratified5,3,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2799,699,10,0.954051724137931,0.9519831332758232
+heart,random_stratified5,4,HVG-logistic,raw-count normalization and within-fold HVG,2799,699,10,0.9636350574712644,0.9667013721781842
+heart,random_stratified5,4,HVG-KNN,raw-count normalization and within-fold HVG,2799,699,10,0.8581034482758622,0.8590761592644961
+heart,random_stratified5,4,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2799,699,10,0.9528017241379312,0.9547498301280658
+heart,leave_donor_group5,0,HVG-logistic,raw-count normalization and within-fold HVG,2956,542,10,0.9410426487277815,0.9445474990708084
+heart,leave_donor_group5,0,HVG-KNN,raw-count normalization and within-fold HVG,2956,542,10,0.856872171192658,0.8526522345577321
+heart,leave_donor_group5,0,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2956,542,10,0.9238607377527671,0.9280921713869956
+heart,leave_donor_group5,1,HVG-logistic,raw-count normalization and within-fold HVG,2805,693,10,0.9641667768576827,0.9681460866163455
+heart,leave_donor_group5,1,HVG-KNN,raw-count normalization and within-fold HVG,2805,693,10,0.8580024848074137,0.8571805634665092
+heart,leave_donor_group5,1,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2805,693,10,0.9576557274535407,0.9621299959021264
+heart,leave_donor_group5,2,HVG-logistic,raw-count normalization and within-fold HVG,2747,751,10,0.9559724183790557,0.9612812053761818
+heart,leave_donor_group5,2,HVG-KNN,raw-count normalization and within-fold HVG,2747,751,10,0.8602848401887524,0.8613500547720765
+heart,leave_donor_group5,2,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2747,751,10,0.9662675566680573,0.9639789726557135
+heart,leave_donor_group5,3,HVG-logistic,raw-count normalization and within-fold HVG,2742,756,10,0.9409587745245286,0.9460531545354381
+heart,leave_donor_group5,3,HVG-KNN,raw-count normalization and within-fold HVG,2742,756,10,0.7695931112329675,0.7514427884815124
+heart,leave_donor_group5,3,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2742,756,10,0.941901853726883,0.9458184935850527
+heart,leave_donor_group5,4,HVG-logistic,raw-count normalization and within-fold HVG,2742,756,10,0.9542949223009863,0.9562589279920631
+heart,leave_donor_group5,4,HVG-KNN,raw-count normalization and within-fold HVG,2742,756,10,0.888408352100744,0.8949989122234644
+heart,leave_donor_group5,4,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2742,756,10,0.9528553752703541,0.9510465052563781
+heart,leave_source_group3,0,HVG-logistic,raw-count normalization and within-fold HVG,655,2843,7,0.8377550059670922,0.7345908764293941
+heart,leave_source_group3,0,HVG-KNN,raw-count normalization and within-fold HVG,655,2843,7,0.7291540894290632,0.6742719559115279
+heart,leave_source_group3,0,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,655,2843,7,0.734035745452912,0.5959927336158815
+heart,leave_source_group3,1,HVG-logistic,raw-count normalization and within-fold HVG,3095,403,7,0.8823896475883586,0.8943656153531023
+heart,leave_source_group3,1,HVG-KNN,raw-count normalization and within-fold HVG,3095,403,7,0.6860823356698302,0.6549136894660716
+heart,leave_source_group3,1,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,3095,403,7,0.8515132954793153,0.8599117767360674
+heart,leave_source_group3,2,HVG-logistic,raw-count normalization and within-fold HVG,3246,252,7,0.9506874767744333,0.9558524588286493
+heart,leave_source_group3,2,HVG-KNN,raw-count normalization and within-fold HVG,3246,252,7,0.7480594170035164,0.7597860273721
+heart,leave_source_group3,2,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,3246,252,7,0.9525189786059352,0.9577527300804419
+pbmc,random_stratified5,0,HVG-logistic,raw-count normalization and within-fold HVG,2589,648,8,0.9296730503795722,0.9428208419169423
+pbmc,random_stratified5,0,HVG-KNN,raw-count normalization and within-fold HVG,2589,648,8,0.49289423740510696,0.5010438464539643
+pbmc,random_stratified5,0,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2589,648,8,0.9264587646652864,0.9363895360027428
+pbmc,random_stratified5,1,HVG-logistic,raw-count normalization and within-fold HVG,2589,648,8,0.9402624528072099,0.9513069240684221
+pbmc,random_stratified5,1,HVG-KNN,raw-count normalization and within-fold HVG,2589,648,8,0.522268806073154,0.5346666039692677
+pbmc,random_stratified5,1,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2589,648,8,0.9326012361466326,0.9408316258345961
+pbmc,random_stratified5,2,HVG-logistic,raw-count normalization and within-fold HVG,2590,647,8,0.9518650793650794,0.9614909750756747
+pbmc,random_stratified5,2,HVG-KNN,raw-count normalization and within-fold HVG,2590,647,8,0.5548260073260073,0.5620443977297623
+pbmc,random_stratified5,2,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2590,647,8,0.9435470085470086,0.9523756810314198
+pbmc,random_stratified5,3,HVG-logistic,raw-count normalization and within-fold HVG,2590,647,8,0.9532142857142858,0.9640052888191761
+pbmc,random_stratified5,3,HVG-KNN,raw-count normalization and within-fold HVG,2590,647,8,0.5399945195469492,0.5400334840494558
+pbmc,random_stratified5,3,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2590,647,8,0.954485294117647,0.9665847276677981
+pbmc,random_stratified5,4,HVG-logistic,raw-count normalization and within-fold HVG,2590,647,8,0.9431219613362889,0.9533549045308811
+pbmc,random_stratified5,4,HVG-KNN,raw-count normalization and within-fold HVG,2590,647,8,0.5665664511364865,0.5711748049636691
+pbmc,random_stratified5,4,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,2590,647,8,0.9489852671013292,0.9532110941286288
+pbmc,leave_batch2,0,HVG-logistic,raw-count normalization and within-fold HVG,1450,1787,8,0.8978151398402139,0.9099491495387562
+pbmc,leave_batch2,0,HVG-KNN,raw-count normalization and within-fold HVG,1450,1787,8,0.5191965574775849,0.5285530312084186
+pbmc,leave_batch2,0,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,1450,1787,8,0.9109972262494868,0.9226275599237458
+pbmc,leave_batch2,1,HVG-logistic,raw-count normalization and within-fold HVG,1787,1450,8,0.9592966933139535,0.9658097726481125
+pbmc,leave_batch2,1,HVG-KNN,raw-count normalization and within-fold HVG,1787,1450,8,0.5372383720930233,0.5327694772079314
+pbmc,leave_batch2,1,PCA50-HVG-logistic,within-fold dense PCA50 of normalized HVGs,1787,1450,8,0.9518900799418605,0.9585337079775638

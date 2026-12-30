@@ -67,6 +67,12 @@ SCRIPTS = [
     "wp6_luca_donor_proxy_statistics.py",
     "wp7_matched_pretraining_ablation.py",
     "wp7_synthesize_matched_pretraining.py",
+    "wp9_download_cross_tissue.py",
+    "wp9_ncbi_human_mapping.py",
+    "wp9_cross_tissue_audit.py",
+    "wp9_cross_tissue_embed.py",
+    "wp9_cross_tissue_fm_evaluate.py",
+    "audit_wp9_cross_tissue.py",
     "build_research_outline_docx.py",
 ]
 
@@ -139,6 +145,18 @@ TABLES = [
     "work/wp7/matched_pretraining/synthesis/matched_pretraining_permutation_summary.csv",
     "work/wp7/matched_pretraining/synthesis/matched_pretraining_embedding_geometry.csv",
     "work/wp7/matched_pretraining/synthesis/matched_pretraining_embedding_geometry_summary.csv",
+    "work/wp9_cross_tissue/cross_tissue_conventional_metrics.csv",
+    "work/wp9_cross_tissue/cross_tissue_conventional_summary.csv",
+    "work/wp9_cross_tissue/cross_tissue_foundation_metrics.csv",
+    "work/wp9_cross_tissue/cross_tissue_foundation_summary.csv",
+    "work/wp9_cross_tissue/cross_tissue_all_metrics.csv",
+    "work/wp9_cross_tissue/cross_tissue_all_summary.csv",
+    "work/wp9_cross_tissue/heart_gene_visibility_summary.csv",
+    "work/wp9_cross_tissue/heart_visibility_groups.csv",
+    "work/wp9_cross_tissue/heart_cell_visibility.csv.gz",
+    "work/wp9_cross_tissue/pbmc_gene_visibility_summary.csv",
+    "work/wp9_cross_tissue/pbmc_visibility_groups.csv",
+    "work/wp9_cross_tissue/pbmc_cell_visibility.csv.gz",
     "outputs/manuscript_figures/transportability_envelope_source.csv",
 ]
 

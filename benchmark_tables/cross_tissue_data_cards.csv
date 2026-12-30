@@ -1,0 +1,3 @@
+dataset,accession_or_resource,n_cells,n_genes,raw_integer_counts,labels,biological_or_technical_groups,full_transcriptome,sha256,role
+Heart Cell Atlas subsampled,hca_subsampled_20k.h5ad,20000,26662,true,author cell type; unassigned and doublets retained in transcriptome audit,14 donors; 145 samples; 3 sources,true,4a54acfa72faf108473f8c2705894eea2194b45a2b5e21b7630bdd32eaf1e808,cross-tissue visibility and transfer
+PBMC combined 4K and 8K,pbmc_12039.h5ad,12039,3346,true,author blood-cell labels; Other excluded from benchmark folds,2 batches,false,f34b9f3de7c31316fa9648364b138b9bf2b934135258327061d1274f0cfe9eed,filtered-panel cross-tissue transfer

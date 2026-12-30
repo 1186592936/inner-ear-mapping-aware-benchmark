@@ -1,6 +1,6 @@
 # R-redrawn manuscript figure contract
 
-All twelve figures were drawn in R 4.6.2 with `ggplot2`, `patchwork`, `svglite`, `ragg`, and base-PDF export. The common style uses Arial text, black or white text only, a shared teal/orange/gray/mustard/purple evidence palette, a white background, thin black axes, and a 5 pt minimum rendered glyph size.
+All publication figures were drawn in R 4.6.2 with `ggplot2`, `patchwork`, `svglite`, `ragg`, and base-PDF export. The common style uses Arial text, black or white text only, a shared teal/orange/gray/mustard/purple evidence palette, a white background, thin black axes, and a 5 pt minimum rendered glyph size.
 
 ## Main figures
 
@@ -19,5 +19,6 @@ All twelve figures were drawn in R 4.6.2 with `ggplot2`, `patchwork`, `svglite`,
 5. **Human transfer**: bubble interval chart, paired within-domain/directed slopes, and hair-cell F1 diverging bars.
 6. **Independent adult utricle**: performance bubble heatmap, condition dot plot, and donor-proxy holdout lines.
 7. **Matched pretraining**: geometry dot-range plot, frozen-transfer trajectories, full-adaptation ribbons, and label-permutation dot plot.
+8. **Cross-tissue portability**: heart transcriptome visibility decomposition, matched foundation-model and baseline performance across five split scenarios, and a Geneformer/scGPT cardiac cell-type visibility dumbbell plot.
 
-The PNG images embedded in manuscript v18 are byte-identical to the corresponding R exports. PDF/SVG/TIFF/PNG versions, source scripts, alignment manifests, source validation, PDF text audits, and collision audits are retained in `outputs/r_figures_v1/`.
+The PNG images embedded in manuscript v24 are byte-identical to the corresponding R exports. PDF/SVG/TIFF/PNG versions, source scripts, alignment manifests, source validation, PDF text audits, and collision audits are retained in `outputs/r_figures_v1/`.

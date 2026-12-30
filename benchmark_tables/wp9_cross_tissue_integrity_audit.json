@@ -1,0 +1,97 @@
+{
+  "datasets": {
+    "Heart Cell Atlas subsampled": {
+      "shape": [
+        20000,
+        26662
+      ],
+      "sha256_matches": true,
+      "raw_integer_counts": true,
+      "finite_values": true
+    },
+    "PBMC combined 4K and 8K": {
+      "shape": [
+        12039,
+        3346
+      ],
+      "sha256_matches": true,
+      "raw_integer_counts": true,
+      "finite_values": true
+    }
+  },
+  "gene_visibility_sums_to_100": true,
+  "cell_visibility_bounds": {
+    "heart": {
+      "min": 0.2570120096206665,
+      "max": 0.9983333349227904,
+      "finite": true
+    },
+    "pbmc": {
+      "min": 0.9842602014541626,
+      "max": 1.0,
+      "finite": true
+    }
+  },
+  "conventional_metrics": {
+    "rows": 60,
+    "finite": true,
+    "in_0_1": true
+  },
+  "foundation_metrics": {
+    "rows": 80,
+    "finite": true,
+    "in_0_1": true
+  },
+  "combined_metrics": {
+    "rows": 140,
+    "methods": [
+      "HVG-KNN",
+      "HVG-logistic",
+      "PCA50-HVG-logistic",
+      "geneformer-frozen-cosine-knn5",
+      "geneformer-frozen-logistic",
+      "scgpt-frozen-cosine-knn5",
+      "scgpt-frozen-logistic"
+    ]
+  },
+  "embeddings": {
+    "heart_geneformer": {
+      "shape": [
+        3498,
+        768
+      ],
+      "finite": true,
+      "elapsed_s": 1399.0920896530151,
+      "n_cells_matches": true
+    },
+    "heart_scgpt": {
+      "shape": [
+        3498,
+        512
+      ],
+      "finite": true,
+      "elapsed_s": 1485.3395173549652,
+      "n_cells_matches": true
+    },
+    "pbmc_geneformer": {
+      "shape": [
+        3237,
+        768
+      ],
+      "finite": true,
+      "elapsed_s": 1181.6911118030548,
+      "n_cells_matches": true
+    },
+    "pbmc_scgpt": {
+      "shape": [
+        3237,
+        512
+      ],
+      "finite": true,
+      "elapsed_s": 705.8937332630157,
+      "n_cells_matches": true
+    }
+  },
+  "pbmc_panel_constraint_recorded": true,
+  "status": "PASS"
+}

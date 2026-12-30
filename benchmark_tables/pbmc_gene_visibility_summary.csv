@@ -1,0 +1,11 @@
+dataset,model,full_transcriptome,category,n_genes,percent_genes
+pbmc,Geneformer_gc30M,False,visible,3342,99.88045427375971
+pbmc,Geneformer_gc30M,False,resolved_outside_vocabulary,4,0.1195457262402869
+pbmc,Geneformer_gc104M,False,visible,3337,99.73102211595935
+pbmc,Geneformer_gc104M,False,resolved_outside_vocabulary,9,0.26897788404064554
+pbmc,scGPT_whole_human,False,visible,3314,99.04363419007771
+pbmc,scGPT_whole_human,False,resolved_outside_vocabulary,26,0.7770472205618649
+pbmc,scGPT_whole_human,False,symbol_or_identifier_unresolved,6,0.17931858936043035
+pbmc,scGPT_census,False,visible,3302,98.68499701135684
+pbmc,scGPT_census,False,resolved_outside_vocabulary,38,1.1356843992827257
+pbmc,scGPT_census,False,symbol_or_identifier_unresolved,6,0.17931858936043035
