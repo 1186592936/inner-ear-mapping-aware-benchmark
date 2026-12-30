@@ -7,25 +7,25 @@
         <mxCell id="ga-title" value="Mapping-aware evaluation of single-cell foundation models in the inner ear" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=25;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="150" y="24" width="800" height="52" as="geometry"/>
         </mxCell>
-        <mxCell id="ga-input" value="Inner-ear single-cell data&#xa;Adult utricle | fetal vestibule&#xa;Tissue | organoid | development" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#E7EEF0;strokeColor=#5F6B73;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#000000;spacing=12;" vertex="1" parent="1">
+        <mxCell id="ga-input" value="Inner-ear single-cell data&#xa;Adult utricle | fetal vestibule&#xa;Tissue | organoid | development" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#D9CC97;strokeColor=#3E5B85;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#000000;spacing=12;" vertex="1" parent="1">
           <mxGeometry x="45" y="135" width="255" height="115" as="geometry"/>
         </mxCell>
-        <mxCell id="ga-input2" value="Gene identifiers and sequences&#xa;Mouse and human&#xa;NCBI Gene | Ensembl | HCOP" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#E7EEF0;strokeColor=#5F6B73;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#000000;spacing=12;" vertex="1" parent="1">
+        <mxCell id="ga-input2" value="Gene identifiers and sequences&#xa;Mouse and human&#xa;NCBI Gene | Ensembl | HCOP" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#D9CC97;strokeColor=#3E5B85;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#000000;spacing=12;" vertex="1" parent="1">
           <mxGeometry x="45" y="350" width="255" height="115" as="geometry"/>
         </mxCell>
-        <mxCell id="ga-audit" value="Mapping-aware evaluation&#xa;&#xa;Identifier resolution&#xa;Orthology policy&#xa;Vocabulary membership&#xa;Expression visibility&#xa;Label transfer and adaptation" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#007C91;strokeColor=#005A6B;strokeWidth=2.2;fontFamily=Arial;fontSize=19;fontColor=#FFFFFF;fontStyle=1;spacing=16;" vertex="1" parent="1">
+        <mxCell id="ga-audit" value="Mapping-aware evaluation&#xa;&#xa;Identifier resolution&#xa;Orthology policy&#xa;Vocabulary membership&#xa;Expression visibility&#xa;Label transfer and adaptation" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#0E8B88;strokeColor=#3E5B85;strokeWidth=2.2;fontFamily=Arial;fontSize=19;fontColor=#FFFFFF;fontStyle=1;spacing=16;" vertex="1" parent="1">
           <mxGeometry x="380" y="150" width="310" height="270" as="geometry"/>
         </mxCell>
-        <mxCell id="ga-output" value="What changes the answer?&#xa;&#xa;Mapping resource changes global visibility&#xa;Transportability follows sample and domain&#xa;Supervision changes apparent model value&#xa;Global visibility is not a universal cell score" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#F9E6D6;strokeColor=#A95E28;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#000000;spacing=14;" vertex="1" parent="1">
+        <mxCell id="ga-output" value="What changes the answer?&#xa;&#xa;Mapping resource changes global visibility&#xa;Transportability follows sample and domain&#xa;Supervision changes apparent model value&#xa;Global visibility is not a universal cell score" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#F8E288;strokeColor=#E37632;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#000000;spacing=14;" vertex="1" parent="1">
           <mxGeometry x="770" y="145" width="285" height="185" as="geometry"/>
         </mxCell>
-        <mxCell id="ga-benchmark" value="Reproducible inner-ear benchmark&#xa;Frozen weights | paired controls&#xa;Sample-aware evaluation | source data" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#E7EEF0;strokeColor=#5F6B73;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#000000;spacing=12;" vertex="1" parent="1">
+        <mxCell id="ga-benchmark" value="Reproducible inner-ear benchmark&#xa;Frozen weights | paired controls&#xa;Sample-aware evaluation | source data" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#D9CC97;strokeColor=#3E5B85;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#000000;spacing=12;" vertex="1" parent="1">
           <mxGeometry x="770" y="385" width="285" height="115" as="geometry"/>
         </mxCell>
-        <mxCell id="ga-e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#3F4B52;strokeWidth=2.4;endArrow=block;endFill=1;" edge="1" parent="1" source="ga-input" target="ga-audit"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="ga-e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#3F4B52;strokeWidth=2.4;endArrow=block;endFill=1;" edge="1" parent="1" source="ga-input2" target="ga-audit"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="ga-e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#3F4B52;strokeWidth=2.4;endArrow=block;endFill=1;" edge="1" parent="1" source="ga-audit" target="ga-output"><mxGeometry relative="1" as="geometry"/></mxCell>
-        <mxCell id="ga-e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#3F4B52;strokeWidth=2.4;endArrow=block;endFill=1;" edge="1" parent="1" source="ga-audit" target="ga-benchmark"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ga-e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#524079;strokeWidth=2.4;endArrow=block;endFill=1;" edge="1" parent="1" source="ga-input" target="ga-audit"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ga-e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#524079;strokeWidth=2.4;endArrow=block;endFill=1;" edge="1" parent="1" source="ga-input2" target="ga-audit"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ga-e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#524079;strokeWidth=2.4;endArrow=block;endFill=1;" edge="1" parent="1" source="ga-audit" target="ga-output"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ga-e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#524079;strokeWidth=2.4;endArrow=block;endFill=1;" edge="1" parent="1" source="ga-audit" target="ga-benchmark"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="ga-foot" value="From global coverage to reproducible evidence" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="250" y="555" width="600" height="38" as="geometry"/>
         </mxCell>

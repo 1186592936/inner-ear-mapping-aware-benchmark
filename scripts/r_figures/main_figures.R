@@ -54,7 +54,7 @@ build_main_figures <- function() {
     geom_segment(
       data = seg,
       aes(x = `Non-hair cells`, xend = `Hair cells`, y = model, yend = model),
-      colour = "#737B80", linewidth = 0.55
+      colour = PAL$hvg_logistic, linewidth = 0.55
     ) +
     geom_point(
       data = f1b,
@@ -142,7 +142,7 @@ build_main_figures <- function() {
       levels = c("scGPT | KNN", "Geneformer | KNN", "scGPT | logistic", "Geneformer | logistic")
     )
   )]
-  pal_seq <- sequential_palette("#F4F1EA", "#005A6B")
+  pal_seq <- sequential_palette()
   summary[, fill_hex := pal_seq[pmin(256, pmax(1, round(rescale(balanced_accuracy_mean * 100, to = c(1, 256)))))], by = NULL]
   summary[, text_col := contrast_text(fill_hex)]
   p2a <- ggplot(summary, aes(x = policy_clean, y = row_lab, fill = balanced_accuracy_mean * 100)) +
@@ -250,7 +250,7 @@ build_main_figures <- function() {
   )
   long[, method := factor(as.character(method), levels = c("HVG-logistic", "HVG-KNN", "Geneformer", "scGPT", "scANVI"))]
   long[, best := balanced_accuracy == max(balanced_accuracy), by = task]
-  pal_t <- sequential_palette("#F5EFE3", "#005A6B")
+  pal_t <- sequential_palette()
   long[, fill_hex := pal_t[pmin(256, pmax(1, round(rescale(balanced_accuracy, to = c(1, 256)))))]]
   long[, text_col := contrast_text(fill_hex, threshold = 0.44)]
   fig3 <- ggplot(long, aes(x = task, y = method)) +
@@ -411,7 +411,7 @@ build_main_figures <- function() {
     geom_segment(
       data = rho_seg,
       aes(x = Geneformer, xend = scGPT, y = context, yend = context),
-      inherit.aes = FALSE, colour = "#80888D", linewidth = 0.45
+      inherit.aes = FALSE, colour = "#524079", linewidth = 0.45
     ) +
     geom_vline(xintercept = 0, linetype = "22", colour = "black", linewidth = 0.35) +
     geom_point(aes(fill = model), shape = 21, size = 2.15, colour = "black", stroke = 0.2) +

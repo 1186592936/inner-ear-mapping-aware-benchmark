@@ -110,7 +110,7 @@ build_extended_figures <- function() {
     policy_lab = factor(policy_map[resource_policy], levels = c("NCBI single", "g:Orth", "HCOP strict", "HCOP primary")),
     expression_pct = expression_fraction_mapped * 100
   )]
-  pal2 <- sequential_palette("#F4F1EA", "#005A6B")
+  pal2 <- sequential_palette()
   mod[, fill_hex := pal2[pmin(256, pmax(1, round(rescale(expression_pct, to = c(1, 256)))))]]
   mod[, text_col := contrast_text(fill_hex, threshold = 0.42)]
   pe2a <- ggplot(mod, aes(x = policy_lab, y = module_lab)) +
@@ -140,7 +140,7 @@ build_extended_figures <- function() {
     geom_point(aes(fill = or), shape = 21, size = 2.7, colour = "black", stroke = 0.24) +
     geom_text(aes(label = q), x = 1.82, family = FONT, size = 1.85, colour = "black") +
     scale_fill_gradient2(
-      low = PAL$primary, mid = "#F4F1EA", high = PAL$scgpt,
+      low = PAL$primary, mid = "#F8E288", high = PAL$scgpt,
       midpoint = 1, trans = "log10", name = "OR"
     ) +
     scale_x_log10(limits = c(0.018, 4.2), breaks = c(0.03, 0.1, 0.3, 1, 3)) +
@@ -175,8 +175,8 @@ build_extended_figures <- function() {
   )]
   bio_cols <- c(
     "Protein-coding" = PAL$primary, "ncRNA" = PAL$scgpt, "Pseudogene" = PAL$accent,
-    "Unknown" = PAL$hvg_logistic, "Other" = PAL$hvg_knn, "rRNA" = "#B58B85",
-    "snRNA" = "#7D8FA3", "snoRNA" = "#7A9C8A"
+    "Unknown" = PAL$hvg_logistic, "Other" = "#A76F98", "rRNA" = "#AA3844",
+    "snRNA" = "#28B6D1", "snoRNA" = "#72BA28"
   )
   pe2c <- ggplot(bio_long, aes(x = policy, y = retention_pct, colour = biotype_lab, group = biotype_lab)) +
     geom_line(linewidth = 0.52) +
@@ -233,7 +233,7 @@ build_extended_figures <- function() {
         yend = interaction(validation_lab, model_lab, sep = " | "),
         x = `Simple probability`, xend = `Six-feature composite`
       ),
-      inherit.aes = FALSE, colour = "#788288", linewidth = 0.55
+      inherit.aes = FALSE, colour = "#524079", linewidth = 0.55
     ) +
     geom_point(aes(fill = score), shape = 21, size = 2.2, colour = "black", stroke = 0.2) +
     scale_colour_manual(values = score_cols, name = NULL) +
@@ -360,7 +360,7 @@ build_extended_figures <- function() {
     geom_area(fill = PAL$primary, alpha = 0.18, colour = NA) +
     geom_line(colour = "black", linewidth = 0.48) +
     geom_point(shape = 21, fill = PAL$primary, colour = "black", size = 2.25, stroke = 0.22) +
-    geom_hline(yintercept = 0.5, linetype = "22", colour = "#737B80", linewidth = 0.35) +
+    geom_hline(yintercept = 0.5, linetype = "22", colour = PAL$hvg_logistic, linewidth = 0.35) +
     scale_x_continuous(breaks = 1:4, labels = c("E14", "E16", "P1", "P7"), expand = c(0.08, 0.08)) +
     scale_y_continuous(limits = c(0.45, 1.03), breaks = seq(0.5, 1.0, 0.1)) +
     labs(title = "Held-out AUROC", x = NULL, y = "AUROC") +
@@ -519,7 +519,7 @@ build_extended_figures <- function() {
       shape = 21, size = 2.25, colour = "black", stroke = 0.2,
       position = position_dodge(width = 0.66)
     ) +
-    geom_hline(yintercept = 50, linetype = "22", colour = "#737B80", linewidth = 0.35) +
+    geom_hline(yintercept = 50, linetype = "22", colour = PAL$hvg_logistic, linewidth = 0.35) +
     scale_fill_manual(values = METHOD_COLS[c("HVG-logistic", "Geneformer", "scGPT", "scANVI")], name = NULL) +
     scale_y_continuous(limits = c(45, 102), breaks = seq(50, 100, 10)) +
     labs(title = "External condition strata", x = NULL, y = "Balanced accuracy (%)") +

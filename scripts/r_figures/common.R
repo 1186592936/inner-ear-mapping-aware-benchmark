@@ -19,17 +19,17 @@ dir.create(QA_DIR, recursive = TRUE, showWarnings = FALSE)
 FONT <- "Arial"
 
 PAL <- list(
-  geneformer = "#007C91",
-  scgpt = "#D9823B",
-  hvg_logistic = "#5F6B73",
-  hvg_knn = "#A5ADB4",
-  scanvi = "#8B5F9E",
-  random = "#9AA3A8",
-  inner = "#007C91",
-  shuffled = "#D9823B",
-  primary = "#007C91",
-  neutral = "#B8C0C6",
-  accent = "#C8A73A",
+  geneformer = "#0E8B88",
+  scgpt = "#E37632",
+  hvg_logistic = "#3E5B85",
+  hvg_knn = "#A7BB81",
+  scanvi = "#885287",
+  random = "#D9CC97",
+  inner = "#0E8B88",
+  shuffled = "#E37632",
+  primary = "#0E8B88",
+  neutral = "#D9CC97",
+  accent = "#F2C81C",
   white = "#FFFFFF",
   black = "#000000"
 )
@@ -56,7 +56,7 @@ base_theme <- theme_minimal(base_size = 7, base_family = FONT) +
     axis.ticks = element_line(colour = "black", linewidth = 0.28),
     axis.line = element_line(colour = "black", linewidth = 0.34),
     panel.grid = element_blank(),
-    strip.background = element_rect(fill = "#EEF1F3", colour = NA),
+    strip.background = element_rect(fill = "#D9CC97", colour = NA),
     strip.text = element_text(family = FONT, colour = "black", face = "bold", size = 6.4),
     legend.title = element_text(family = FONT, colour = "black", size = 6.2, face = "bold"),
     legend.text = element_text(family = FONT, colour = "black", size = 5.8),
@@ -102,12 +102,14 @@ contrast_text <- function(hex, threshold = 0.48) {
   ifelse(relative_luminance(hex) < threshold, "white", "black")
 }
 
-sequential_palette <- function(low = "#F4F1EA", high = "#005A6B") {
-  grDevices::colorRampPalette(c(low, "#D9E2E5", "#7FA8B2", high))(256)
+sequential_palette <- function(low = "#D9CC97", high = "#0E8B88") {
+  grDevices::colorRampPalette(
+    c(low, "#F8E288", "#CAE462", "#A7BB81", "#28B6D1", high)
+  )(256)
 }
 
 diverging_palette <- function(n = 11) {
-  grDevices::colorRampPalette(c("#B75D3B", "#F2E8D5", "#007C91"))(n)
+  grDevices::colorRampPalette(c("#AA3844", "#D9CC97", "#0E8B88"))(n)
 }
 
 save_panel_label <- function(plot, stem, width_in, height_in, panel_ids = NULL,

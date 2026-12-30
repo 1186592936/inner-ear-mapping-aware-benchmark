@@ -8,6 +8,7 @@ Public code and aggregate-result repository: <https://github.com/1186592936/inne
 
 The repository contains analysis code, configuration, benchmark tables, checksums, reporting standards, R figure sources and aggregate figure exports. It excludes manuscript files, credentialed patient-level records and prediction caches.
 The `figures_schematics/` directory contains the editable draw.io sources and rendered previews for the technical roadmap and graphical abstract.
+The figure palette follows a reference-guided yellow–orange–wine–purple–cyan–green system; every figure label remains black or white.
 
 ## One-line report generation
 
