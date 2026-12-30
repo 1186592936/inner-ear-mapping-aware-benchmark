@@ -21,7 +21,7 @@ inner-ear-map-audit --root <analysis-root> --output <report-directory>
 Install editable from the repository root with:
 
 ```powershell
-python -m pip install -e software_package
+python -m pip install -e .
 ```
 
 The command writes:
@@ -47,7 +47,7 @@ The command writes:
 
 ## Inputs
 
-The report generator reads frozen analysis tables under `work/wp1`, `work/wp6`, `work/wp4` and `work/wp3`. It does not download datasets, download model weights or retrain models. The associated scripts, environment lock, model hashes and benchmark-table manifest document those steps.
+The report generator reads frozen analysis tables under `work/wp1`, `work/wp6`, `work/wp4` and `work/wp3`. It does not download datasets, download model weights or retrain models. Dependencies are pinned in `pyproject.toml` and `environment-lock.txt`; model hashes are recorded in `model_hashes.csv`; figure source data are stored in `outputs/manuscript_figures/`, `outputs/manuscript_figures_extended/`, and `benchmark_tables/`. The associated scripts and benchmark-table manifest document the remaining steps.
 
 ## Output semantics
 

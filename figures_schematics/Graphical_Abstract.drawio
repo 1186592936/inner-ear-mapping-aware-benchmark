@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0"/>
         <mxCell id="1" parent="0"/>
-        <mxCell id="ga-title" value="Mapping-aware evaluation of single-cell foundation models in the inner ear" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=25;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+        <mxCell id="ga-title" value="Mapping-aware evaluation of single-cell foundation models" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=25;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="150" y="24" width="800" height="52" as="geometry"/>
         </mxCell>
         <mxCell id="ga-input" value="Inner-ear single-cell data&#xa;Adult utricle | fetal vestibule&#xa;Tissue | organoid | development" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#D9CC97;strokeColor=#3E5B85;strokeWidth=1.7;fontFamily=Arial;fontSize=18;fontColor=#000000;spacing=12;" vertex="1" parent="1">
