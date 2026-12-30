@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="106.4727mm" viewBox="0 0 1100 640">
 <rect width="100%" height="100%" fill="#FFFFFF"/>
-<rect x="20.0" y="20.0" width="520.0" height="285.0" rx="8" fill="#F7F9FA" stroke="#A7BB81" stroke-width="1.5"/>
+<rect x="20.0" y="20.0" width="520.0" height="285.0" rx="8" fill="#FFFFFF" stroke="#A7BB81" stroke-width="1.5"/>
 <text x="36.0" y="50.0" text-anchor="start" font-family="Arial" font-size="18.0" font-weight="700" fill="#000000">
 <tspan x="36.0" dy="0.0">A | Mapping and representability</tspan>
 </text>
-<rect x="560.0" y="20.0" width="520.0" height="285.0" rx="8" fill="#F7F9FA" stroke="#A7BB81" stroke-width="1.5"/>
+<rect x="560.0" y="20.0" width="520.0" height="285.0" rx="8" fill="#FFFFFF" stroke="#A7BB81" stroke-width="1.5"/>
 <text x="576.0" y="50.0" text-anchor="start" font-family="Arial" font-size="18.0" font-weight="700" fill="#000000">
 <tspan x="576.0" dy="0.0">B | Transportability</tspan>
 </text>
-<rect x="20.0" y="330.0" width="520.0" height="290.0" rx="8" fill="#F7F9FA" stroke="#A7BB81" stroke-width="1.5"/>
+<rect x="20.0" y="330.0" width="520.0" height="290.0" rx="8" fill="#FFFFFF" stroke="#A7BB81" stroke-width="1.5"/>
 <text x="36.0" y="360.0" text-anchor="start" font-family="Arial" font-size="18.0" font-weight="700" fill="#000000">
 <tspan x="36.0" dy="0.0">C | Supervision and adaptation</tspan>
 </text>
-<rect x="560.0" y="330.0" width="520.0" height="290.0" rx="8" fill="#F7F9FA" stroke="#A7BB81" stroke-width="1.5"/>
+<rect x="560.0" y="330.0" width="520.0" height="290.0" rx="8" fill="#FFFFFF" stroke="#A7BB81" stroke-width="1.5"/>
 <text x="576.0" y="360.0" text-anchor="start" font-family="Arial" font-size="18.0" font-weight="700" fill="#000000">
 <tspan x="576.0" dy="0.0">D | Evaluation and reporting</tspan>
 </text>
