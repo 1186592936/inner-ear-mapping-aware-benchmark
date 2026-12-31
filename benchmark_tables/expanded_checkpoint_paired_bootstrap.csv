@@ -1,0 +1,25 @@
+dataset,classifier,scheme,candidate,anchor,delta_pp,ci95_low_pp,ci95_high_pp
+GSE71982 mouse301,logreg_balanced,stratified5,Geneformer-V1-10M,Geneformer-V2-104M,-22.361358087505735,-30.604428964967113,-13.89531239484714
+GSE71982 mouse301,logreg_balanced,stratified5,Geneformer-V2-316M,Geneformer-V2-104M,1.3886504532596347,-4.186845973562786,6.743403232818555
+GSE71982 mouse301,logreg_balanced,stratified5,scGPT brain,scGPT whole-human,-10.509839500805693,-17.46453108053604,-3.1415919803016736
+GSE71982 mouse301,knn5_cosine,stratified5,Geneformer-V1-10M,Geneformer-V2-104M,-22.621605942077412,-30.538941630869374,-14.53326569149305
+GSE71982 mouse301,knn5_cosine,stratified5,Geneformer-V2-316M,Geneformer-V2-104M,0.43005397257025557,-5.155227965789373,5.857918272736813
+GSE71982 mouse301,knn5_cosine,stratified5,scGPT brain,scGPT whole-human,-12.726219687599183,-19.206132076440696,-6.431400306051346
+GSE207817 human raw UMI,logreg_balanced,stratified5,Geneformer-V1-10M,Geneformer-V2-104M,-9.285297166378514,-11.435905421977417,-7.1523384162277175
+GSE207817 human raw UMI,logreg_balanced,stratified5,Geneformer-V2-316M,Geneformer-V2-104M,-0.7743631910658997,-2.5256981524667124,0.95157261469182
+GSE207817 human raw UMI,logreg_balanced,stratified5,scGPT brain,scGPT whole-human,-0.29697816131237237,-2.549149712516586,2.0549143078284016
+GSE207817 human raw UMI,logreg_balanced,leave_one_sample,Geneformer-V1-10M,Geneformer-V2-104M,-11.75532212114511,-14.129375025129674,-9.30568960837924
+GSE207817 human raw UMI,logreg_balanced,leave_one_sample,Geneformer-V2-316M,Geneformer-V2-104M,-2.8108282025250273,-4.817419786096255,-0.8254571589401227
+GSE207817 human raw UMI,logreg_balanced,leave_one_sample,scGPT brain,scGPT whole-human,2.008048784729203,-0.27715888987172393,4.380625376945028
+GSE207817 human raw UMI,logreg_balanced,cross_condition,Geneformer-V1-10M,Geneformer-V2-104M,-6.782491698162518,-9.42607288609224,-4.1541820795303614
+GSE207817 human raw UMI,logreg_balanced,cross_condition,Geneformer-V2-316M,Geneformer-V2-104M,-0.5151420489726987,-2.938058783321934,1.7058462667363499
+GSE207817 human raw UMI,logreg_balanced,cross_condition,scGPT brain,scGPT whole-human,3.0342818171766313,0.2297941377508042,5.882228147239751
+GSE207817 human raw UMI,knn5_cosine,stratified5,Geneformer-V1-10M,Geneformer-V2-104M,-3.464961002774315,-5.4954800771983425,-1.3288602187286433
+GSE207817 human raw UMI,knn5_cosine,stratified5,Geneformer-V2-316M,Geneformer-V2-104M,1.3341068593944763,-0.5557842467130386,3.1594094527763286
+GSE207817 human raw UMI,knn5_cosine,stratified5,scGPT brain,scGPT whole-human,-2.806633202323992,-5.279680451127827,-0.3408932089582222
+GSE207817 human raw UMI,knn5_cosine,leave_one_sample,Geneformer-V1-10M,Geneformer-V2-104M,-6.614072278959431,-8.947398677174213,-4.310932712798026
+GSE207817 human raw UMI,knn5_cosine,leave_one_sample,Geneformer-V2-316M,Geneformer-V2-104M,3.752114681757871,1.6954964114832347,5.666588697680031
+GSE207817 human raw UMI,knn5_cosine,leave_one_sample,scGPT brain,scGPT whole-human,-5.182024003859918,-7.858468045112775,-2.710995235414748
+GSE207817 human raw UMI,knn5_cosine,cross_condition,Geneformer-V1-10M,Geneformer-V2-104M,-12.214725367898357,-14.978532527843672,-9.609270083631541
+GSE207817 human raw UMI,knn5_cosine,cross_condition,Geneformer-V2-316M,Geneformer-V2-104M,4.678027502915041,2.398932441397611,6.84431144706686
+GSE207817 human raw UMI,knn5_cosine,cross_condition,scGPT brain,scGPT whole-human,1.7307838335812793,-0.9133181215069818,4.343444624261185

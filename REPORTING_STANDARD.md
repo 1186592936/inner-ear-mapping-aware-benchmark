@@ -1,6 +1,58 @@
-# Mapping-aware inner-ear foundation-model reporting standard
+# Mapping-aware foundation-model reporting standard
 
-Version 0.1.0, frozen 2026-12-26.
+Version 1.0.0, frozen 2026-12-31. Inner-ear cohorts remain the primary
+biological validation setting; heart and peripheral-blood cohorts are
+cross-tissue portability tests.
+
+## MAFM-Audit report contract
+
+The executable report contract is `mafm-audit-report/1.0`. Run:
+
+```powershell
+mafm-audit --root <analysis-root> --output <report-directory> --strict
+```
+
+The command validates required evidence, copies frozen tables with role
+metadata, and writes:
+
+- `audit_report.json`, conforming to `report_schema.json`;
+- `standard_report_index.csv`, mapping each report section to its source,
+  row count, column count, presence and SHA-256;
+- standardized CSV bundles for mapping, benchmark, module, risk and
+  cross-tissue evidence;
+- `audit_report.md`, a human-readable interpretation;
+- `SHA256SUMS.txt`, covering every generated report file.
+
+The machine-readable fields are mandatory whether tables are produced by the
+reference scripts or by an external implementation. A missing required table
+produces status `FAIL` in strict mode and exit code 2.
+
+## Checkpoint reporting contract
+
+Every evaluated foundation model or checkpoint must have:
+
+- an immutable source URL or repository commit;
+- model-family name, parameter scale and checkpoint generation;
+- weight, configuration and tokenizer SHA-256 values;
+- tokenizer and vocabulary identity;
+- training-corpus description from the official model card;
+- declared maximum input-context length for the experiment;
+- whether inputs were frozen, classification-head trained, fully adapted or
+  continued-pretrained;
+- license and redistribution status.
+
+Checkpoint coverage must include at least two model families. Scale and
+organ-specific checkpoints are reported as distinct estimands. A new
+checkpoint is counted as evaluated only after finite embeddings and metrics
+are frozen on a declared benchmark with the same cells, labels and splits.
+
+## Cross-tissue denominator contract
+
+Heart Cell Atlas and PBMC are not interchangeable denominators. The heart
+object uses a full-transcriptome audit. PBMC uses a preselected 3,346-gene
+panel and is reported at that panel scale. Cross-tissue comparisons must
+retain dataset identifiers, source tissue, group-holdout unit and whether the
+gene set was prespecified.
 
 ## Minimum required report
 
@@ -71,3 +123,12 @@ Invalid conclusions:
 - a fixed-weight input perturbation is automatically a matched pretraining ablation;
 - a conventional baseline is omitted because the proposed model is expected to win;
 - computational seeds are biological replicates.
+
+## Software contribution language
+
+The software contribution is the combination of the reporting contract,
+source-verified evidence inventory, reproducible command interface and
+machine-readable outputs. Claims of general utility require external
+execution on at least one non-development dataset. A command completing
+without errors is insufficient without the accompanying required-field,
+checksum and statistical audits.

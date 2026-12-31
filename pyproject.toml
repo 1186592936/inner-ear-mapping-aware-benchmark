@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "inner-ear-map-audit"
-version = "0.1.1"
-description = "Mapping-aware representability audit and label-transfer benchmark for inner-ear single-cell foundation models"
+name = "mafm-audit"
+version = "0.2.0"
+description = "Mapping-aware foundation-model audit, transportability benchmark and schema-validated reporting tool"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -14,7 +14,11 @@ authors = [{name = "Inner-ear foundation-model benchmark contributors"}]
 dependencies = ["pandas>=2.0"]
 
 [project.scripts]
+mafm-audit = "mafm_audit.cli:main"
 inner-ear-map-audit = "inner_ear_map_audit.cli:main"
+
+[project.optional-dependencies]
+test = ["jsonschema>=4.20"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

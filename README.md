@@ -1,6 +1,6 @@
 # inner-ear-mapping-aware-benchmark
 
-Reproducible command-line report generator for mapping-aware single-cell foundation-model evaluation, validated in the inner ear and stress-tested in non-inner-ear heart and peripheral-blood datasets.
+MAFM-Audit: a reproducible command-line method and schema-validated reporting standard for mapping-aware single-cell foundation-model evaluation. The framework is validated in the inner ear and stress-tested in non-inner-ear heart and peripheral-blood datasets.
 
 ## Public benchmark repository
 
@@ -15,18 +15,21 @@ The figure palette follows a reference-guided yellow–orange–wine–purple–
 From an installed environment:
 
 ```powershell
-inner-ear-map-audit --root <analysis-root> --output <report-directory>
+mafm-audit --root <analysis-root> --output <report-directory> --strict
 ```
 
-Install editable from the repository root with:
+`inner-ear-map-audit` remains available as a backward-compatible entry point. Install the development environment with:
 
 ```powershell
-python -m pip install -e .
+python -m pip install -e ".[test]"
 ```
 
 The command writes:
 
-- `audit_report.json`: machine-readable metadata, outcomes and warnings;
+- `audit_report.json`: schema-validated report using `mafm-audit-report/1.0`;
+- `report_schema.json`: JSON Schema for external validation;
+- `standard_report_index.csv`: evidence role, source path, required status, dimensions and SHA-256;
+- `SHA256SUMS.txt`: integrity manifest over every generated output;
 - `mapping_summary.csv`: mapping-resource and policy audit;
 - `conventional_baseline_metrics.csv`: PCA/HVG, marker-score and KNN controls;
 - `foundation_vs_baseline_paired.csv`: paired cell-level uncertainty intervals;
@@ -46,7 +49,17 @@ The command writes:
 - `cross_tissue_conventional_summary.csv`, `cross_tissue_foundation_summary.csv` and `cross_tissue_all_summary.csv`: matched random and grouped-holdout performance on Heart Cell Atlas and PBMC;
 - `heart_gene_visibility_summary.csv`, `heart_visibility_groups.csv`, `heart_cell_visibility.csv.gz` and the corresponding PBMC tables: cross-tissue identifier, vocabulary and expression-weighted visibility audits;
 - `cross_tissue_audit_manifest.json`: data scope, checksums, label counts, denominator constraints and selected-cell counts;
+- `expanded_checkpoint_human1677_metrics.csv`, `expanded_checkpoint_mouse301_metrics.csv` and `expanded_checkpoint_paired_bootstrap.csv`: five-checkpoint frozen-transfer results for Geneformer-V1-10M, Geneformer-V2-104M, Geneformer-V2-316M, scGPT whole-human and scGPT brain;
+- `checkpoint_inventory.csv`: checkpoint family, scale, official pretraining scope, source, license terms, input ceiling and file hashes;
 - `audit_report.md`: human-readable report.
+
+Strict mode exits with status 2 when any required evidence table is missing. Non-strict mode records missing evidence as an explicit warning and never silently substitutes data.
+
+## Software method contribution
+
+MAFM-Audit formalizes four objects: the declared mapping estimand, expression-weighted visibility, a domain-aware evaluation envelope and a schema-validated evidence report. The reference test suite checks strict/non-strict behavior, schema conformance, output completeness and SHA-256 verification. GitHub Actions installs the package, runs the tests, exercises both command names and builds wheel and source distributions in a fresh environment.
+
+The report contract is defined in `REPORTING_STANDARD.md`. The public benchmark tables and synthetic package fixture are the release test material. Actual input data, models and embeddings remain under their upstream terms.
 
 ## Inputs
 
@@ -62,7 +75,7 @@ Original software is MIT licensed. GEO/gEAR datasets and Geneformer/scGPT checkp
 
 ## Archival release
 
-Run `release/make_manifest.py` to regenerate SHA-256 manifests. The public repository is <https://github.com/1186592936/inner-ear-mapping-aware-benchmark>. The v0.1.1 release is archived at <https://doi.org/10.5281/zenodo.25696669>; the concept DOI <https://doi.org/10.5281/zenodo.25692986> resolves to the latest version. The earlier v0.1.0 record remains available at <https://doi.org/10.5281/zenodo.25692987> and is not silently overwritten.
+Run `release/make_manifest.py` to regenerate SHA-256 manifests. The public repository is <https://github.com/1186592936/inner-ear-mapping-aware-benchmark>. MAFM-Audit v0.2.0 is identified by its GitHub Release assets and SHA-256 manifest. The concept DOI <https://doi.org/10.5281/zenodo.25692986> resolves archived versions. The v0.1.1 record remains at <https://doi.org/10.5281/zenodo.25696669>; the v0.1.0 record remains at <https://doi.org/10.5281/zenodo.25692987>.
 
 ## R figure reproduction
 
@@ -78,4 +91,10 @@ The cross-tissue Supplementary Figure S8 is reproduced with:
 
 ```powershell
 Rscript scripts/r_figures/cross_tissue_figures.R
+```
+
+The expanded-checkpoint Supplementary Figure S9 is reproduced with:
+
+```powershell
+Rscript scripts/r_figures/checkpoint_expansion_figures.R
 ```

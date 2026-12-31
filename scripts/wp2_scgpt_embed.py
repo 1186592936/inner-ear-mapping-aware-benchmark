@@ -44,8 +44,9 @@ def load_inputs():
     return counts[cells], pheno
 
 
-def load_mapping_and_vocab(source="gorth"):
-    vocab = json.load(open(MODEL / "vocab.json", encoding="utf-8"))
+def load_mapping_and_vocab(source="gorth", model_dir=None):
+    model_dir = pathlib.Path(model_dir or MODEL)
+    vocab = json.load(open(model_dir / "vocab.json", encoding="utf-8"))
     mouse_to_human = {}
     if source == "ncbi":
         ncbi = pd.read_csv(WP1 / "wp1_ncbi_mapping_by_gene.tsv", sep="\t")
@@ -130,7 +131,8 @@ def build_cells(counts, pheno, vocab, mouse_to_human, max_length=1200, n_bins=51
     return cells, pd.DataFrame(metadata)
 
 
-def instantiate_model(vocab, args):
+def instantiate_model(vocab, args, model_dir=None):
+    model_dir = pathlib.Path(model_dir or MODEL)
     model = TransformerModel(
         ntoken=len(vocab),
         d_model=args["embsize"],
@@ -143,7 +145,7 @@ def instantiate_model(vocab, args):
         dropout=args["dropout"],
         pad_token=args["pad_token"],
         pad_value=args["pad_value"],
-        do_mvc=args["MVC"],
+        do_mvc=args.get("MVC", True),
         do_dab=False,
         use_batch_labels=False,
         domain_spec_batchnorm=False,
@@ -157,7 +159,9 @@ def instantiate_model(vocab, args):
         fast_transformer_backend="flash",
         pre_norm=False,
     )
-    state = torch.load(MODEL / "best_model.pt", map_location="cpu", weights_only=False)
+    state = torch.load(
+        model_dir / "best_model.pt", map_location="cpu", weights_only=False
+    )
     model = load_pretrained(model, state, verbose=False)
     model.eval()
     return model
@@ -170,15 +174,24 @@ def main():
     parser.add_argument("--max-length", type=int, default=1200)
     parser.add_argument("--mapping-source", choices=["gorth", "ncbi"], default="gorth")
     parser.add_argument("--tag", default="")
+    parser.add_argument("--model-dir", default=str(MODEL))
+    parser.add_argument("--model-name", default="scgpt_whole_human")
+    parser.add_argument("--threads", type=int, default=0)
     args_cli = parser.parse_args()
-    torch.set_num_threads(max(1, min(16, torch.get_num_threads())))
+    torch.set_num_threads(
+        args_cli.threads
+        if args_cli.threads > 0
+        else max(1, min(16, torch.get_num_threads()))
+    )
     print("torch threads:", torch.get_num_threads(), "intraop:", torch.get_num_interop_threads())
 
     counts, pheno = load_inputs()
     if args_cli.limit:
         pheno = pheno.head(args_cli.limit).copy()
         counts = counts[pheno["cell"].astype(str).tolist()]
-    vocab, mouse_to_human = load_mapping_and_vocab(args_cli.mapping_source)
+    vocab, mouse_to_human = load_mapping_and_vocab(
+        args_cli.mapping_source, model_dir=args_cli.model_dir
+    )
     cells, meta = build_cells(
         counts,
         pheno,
@@ -188,9 +201,14 @@ def main():
         n_bins=51,
     )
     print(meta.describe(include="all").to_string())
-    model_args = json.load(open(MODEL / "args.json", encoding="utf-8"))
+    model_args = json.load(
+        open(
+            pathlib.Path(args_cli.model_dir) / "args.json",
+            encoding="utf-8",
+        )
+    )
     # The key exists only for compatibility with an older constructor call.
-    model = instantiate_model(vocab, model_args)
+    model = instantiate_model(vocab, model_args, model_dir=args_cli.model_dir)
     pad_token_id = int(vocab[model_args["pad_token"]])
     pad_value = float(model_args["pad_value"])
     order = np.argsort([len(x[0]) for x in cells], kind="stable")
@@ -230,10 +248,13 @@ def main():
                 )
     embeddings = np.vstack(embeddings)[inv_order]
     suffix = f"_{args_cli.tag}" if args_cli.tag else ""
-    np.save(WP2 / f"scgpt_whole_human_embeddings{suffix}.npy", embeddings)
-    meta.to_csv(WP2 / f"scgpt_whole_human_sequence_metadata{suffix}.csv", index=False)
+    np.save(WP2 / f"{args_cli.model_name}_embeddings{suffix}.npy", embeddings)
+    meta.to_csv(
+        WP2 / f"{args_cli.model_name}_sequence_metadata{suffix}.csv",
+        index=False,
+    )
     run_meta = {
-        "model_dir": str(MODEL),
+        "model_dir": str(pathlib.Path(args_cli.model_dir).resolve()),
         "mapping_source": args_cli.mapping_source,
         "model_class": "scgpt.model.TransformerModel",
         "n_cells": int(len(meta)),
@@ -250,7 +271,7 @@ def main():
         "embedding_global_std": float(np.std(embeddings)),
         "embedding_mean_norm": float(np.linalg.norm(embeddings, axis=1).mean()),
     }
-    (WP2 / f"scgpt_whole_human_run_metadata{suffix}.json").write_text(
+    (WP2 / f"{args_cli.model_name}_run_metadata{suffix}.json").write_text(
         json.dumps(run_meta, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(json.dumps(run_meta, ensure_ascii=False, indent=2))

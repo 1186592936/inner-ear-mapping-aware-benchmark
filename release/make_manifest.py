@@ -73,6 +73,11 @@ SCRIPTS = [
     "wp9_cross_tissue_embed.py",
     "wp9_cross_tissue_fm_evaluate.py",
     "audit_wp9_cross_tissue.py",
+    "wp10_expand_human_raw_embeddings.py",
+    "wp10_merge_human_shards.py",
+    "wp10_evaluate_expanded_checkpoints.py",
+    "audit_wp10_checkpoint_expansion.py",
+    "resume_hf_parallel.py",
     "build_research_outline_docx.py",
 ]
 
@@ -157,6 +162,11 @@ TABLES = [
     "work/wp9_cross_tissue/pbmc_gene_visibility_summary.csv",
     "work/wp9_cross_tissue/pbmc_visibility_groups.csv",
     "work/wp9_cross_tissue/pbmc_cell_visibility.csv.gz",
+    "work/wp10_checkpoint_expansion/model_inventory.csv",
+    "work/wp10_checkpoint_expansion/evaluation/expanded_checkpoint_human1677_metrics.csv",
+    "work/wp10_checkpoint_expansion/evaluation/expanded_checkpoint_mouse301_metrics.csv",
+    "work/wp10_checkpoint_expansion/evaluation/expanded_checkpoint_metrics_summary.csv",
+    "work/wp10_checkpoint_expansion/evaluation/expanded_checkpoint_paired_bootstrap.csv",
     "outputs/manuscript_figures/transportability_envelope_source.csv",
 ]
 
@@ -219,6 +229,15 @@ def main():
         root / "work/models/scGPT_whole_human/best_model.pt",
         root / "work/models/scGPT_whole_human/vocab.json",
         root / "work/models/scGPT_whole_human/args.json",
+        root / "work/models/Geneformer-V1-10M/Geneformer-V1-10M/model.safetensors",
+        root / "work/models/Geneformer-V1-10M/Geneformer-V1-10M/config.json",
+        root / "work/data/Geneformer_gc30M_token_dictionary.pkl",
+        root / "work/data/Geneformer_gc30M_gene_median.pkl",
+        root / "work/models/Geneformer-V2-316M/Geneformer-V2-316M/model.safetensors",
+        root / "work/models/Geneformer-V2-316M/Geneformer-V2-316M/config.json",
+        root / "work/models/scGPT_brain/best_model.pt",
+        root / "work/models/scGPT_brain/vocab.json",
+        root / "work/models/scGPT_brain/args.json",
     ]:
         if path.exists():
             models.append(

@@ -1,0 +1,41 @@
+dataset,model,scheme,rows,balanced_accuracy_mean,macro_f1_mean
+GSE207817 human raw UMI,Geneformer-V1-10M|knn5_cosine,cross_condition,2,0.4960716968573195,0.42708875756001563
+GSE207817 human raw UMI,scGPT whole-human|knn5_cosine,cross_condition,2,0.5145251747254315,0.4466238809852938
+GSE207817 human raw UMI,scGPT brain|knn5_cosine,cross_condition,2,0.5356520943279608,0.4516389366081611
+GSE207817 human raw UMI,Geneformer-V2-104M|knn5_cosine,cross_condition,2,0.6015396282032995,0.5510961746332204
+GSE207817 human raw UMI,Geneformer-V1-10M|logreg_balanced,cross_condition,2,0.6315209195074407,0.6052327608277703
+GSE207817 human raw UMI,scGPT whole-human|logreg_balanced,cross_condition,2,0.636815432891171,0.5738889492193346
+GSE207817 human raw UMI,Geneformer-V2-316M|knn5_cosine,cross_condition,2,0.6392437835781866,0.594699085026052
+GSE207817 human raw UMI,scGPT brain|logreg_balanced,cross_condition,2,0.6798414634146341,0.6261250020357672
+GSE207817 human raw UMI,Geneformer-V2-104M|logreg_balanced,cross_condition,2,0.7150730518708696,0.6605687680709131
+GSE207817 human raw UMI,Geneformer-V2-316M|logreg_balanced,cross_condition,2,0.7180454999286835,0.6653523730474682
+GSE207817 human raw UMI,scGPT brain|knn5_cosine,leave_one_sample,1,0.6151825218125528,0.6042873381028522
+GSE207817 human raw UMI,Geneformer-V1-10M|knn5_cosine,leave_one_sample,1,0.6643026014233444,0.6509862380904327
+GSE207817 human raw UMI,scGPT whole-human|knn5_cosine,leave_one_sample,1,0.667325821237586,0.6566764189069795
+GSE207817 human raw UMI,Geneformer-V2-104M|knn5_cosine,leave_one_sample,1,0.7307168589924008,0.7231160531213294
+GSE207817 human raw UMI,Geneformer-V1-10M|logreg_balanced,leave_one_sample,1,0.7546872863978127,0.7533180368431737
+GSE207817 human raw UMI,Geneformer-V2-316M|knn5_cosine,leave_one_sample,1,0.7682106067307306,0.762176886385256
+GSE207817 human raw UMI,scGPT whole-human|logreg_balanced,leave_one_sample,1,0.7765880141530297,0.7672550901724218
+GSE207817 human raw UMI,scGPT brain|logreg_balanced,leave_one_sample,1,0.7967137027059628,0.7924342161668507
+GSE207817 human raw UMI,Geneformer-V2-316M|logreg_balanced,leave_one_sample,1,0.8435947489043464,0.8399933655495957
+GSE207817 human raw UMI,Geneformer-V2-104M|logreg_balanced,leave_one_sample,1,0.8721435004623859,0.8672597455143037
+GSE207817 human raw UMI,scGPT brain|knn5_cosine,stratified5,1,0.6894608580274214,0.6855228868711734
+GSE207817 human raw UMI,scGPT whole-human|knn5_cosine,stratified5,1,0.7174370954123275,0.7114983527741717
+GSE207817 human raw UMI,Geneformer-V1-10M|knn5_cosine,stratified5,1,0.7601967351533915,0.7509478445717402
+GSE207817 human raw UMI,Geneformer-V2-104M|knn5_cosine,stratified5,1,0.7949178561376704,0.7940361605021247
+GSE207817 human raw UMI,Geneformer-V1-10M|logreg_balanced,stratified5,1,0.7980268183828555,0.7928040948436136
+GSE207817 human raw UMI,Geneformer-V2-316M|knn5_cosine,stratified5,1,0.808369989143983,0.806880437364595
+GSE207817 human raw UMI,scGPT brain|logreg_balanced,stratified5,1,0.8174317277150095,0.8148275364919255
+GSE207817 human raw UMI,scGPT whole-human|logreg_balanced,stratified5,1,0.8200945076595232,0.8195637884262782
+GSE207817 human raw UMI,Geneformer-V2-316M|logreg_balanced,stratified5,1,0.8828215793494432,0.8823331240192092
+GSE207817 human raw UMI,Geneformer-V2-104M|logreg_balanced,stratified5,1,0.8909036830043021,0.8891889059380642
+GSE71982 mouse301,scGPT brain|knn5_cosine,stratified5,1,0.2955609727787147,0.29451336982937043
+GSE71982 mouse301,Geneformer-V1-10M|knn5_cosine,stratified5,1,0.3549957153865343,0.34400674708002377
+GSE71982 mouse301,scGPT brain|logreg_balanced,stratified5,1,0.41463882822443615,0.4171443729618915
+GSE71982 mouse301,scGPT whole-human|knn5_cosine,stratified5,1,0.4234849471822176,0.42332432453155655
+GSE71982 mouse301,Geneformer-V1-10M|logreg_balanced,stratified5,1,0.49623680301409834,0.5027566802251972
+GSE71982 mouse301,scGPT whole-human|logreg_balanced,stratified5,1,0.5193564144246526,0.5170491279828684
+GSE71982 mouse301,Geneformer-V2-104M|knn5_cosine,stratified5,1,0.5808791509473892,0.6003819566425406
+GSE71982 mouse301,Geneformer-V2-316M|knn5_cosine,stratified5,1,0.5854979864129988,0.5925741642602612
+GSE71982 mouse301,Geneformer-V2-104M|logreg_balanced,stratified5,1,0.7210375244184177,0.7269491340779415
+GSE71982 mouse301,Geneformer-V2-316M|logreg_balanced,stratified5,1,0.7351909744744732,0.742996408099012

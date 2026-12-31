@@ -1,12 +1,12 @@
 {
-  "title": "inner-ear-map-audit: mapping-aware representability audit and label-transfer benchmark",
-  "description": "Software and frozen benchmark tables for mapping-aware representability auditing of inner-ear single-cell foundation models.",
+  "title": "MAFM-Audit: mapping-aware single-cell foundation-model evaluation and reporting software",
+  "description": "Schema-validated software, frozen benchmark tables, checkpoint evaluations and cross-tissue evidence for mapping-aware foundation-model evaluation.",
   "upload_type": "software",
   "license": "MIT",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "creators": [
     {
-      "name": "Inner-ear foundation-model benchmark contributors"
+      "name": "MAFM-Audit contributors"
     }
   ],
   "keywords": [
@@ -15,6 +15,7 @@
     "inner ear",
     "orthology",
     "label transfer",
+    "computational software",
     "benchmark"
   ]
 }

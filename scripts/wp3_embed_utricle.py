@@ -48,9 +48,30 @@ def resolve_var(var):
     return var
 
 
-def geneformer_embeddings(X, var, obs, batch_size=8, max_genes=510, prefix="utricle"):
-    token_dict = pickle.load(open(DATA / "Geneformer_gc104M_token_dictionary.pkl", "rb"))
-    med = pickle.load(open(DATA / "Geneformer_gc104M_gene_median.pkl", "rb"))
+def geneformer_embeddings(
+    X,
+    var,
+    obs,
+    batch_size=8,
+    max_genes=510,
+    prefix="utricle",
+    token_dictionary_path=None,
+    median_dictionary_path=None,
+    model_dir=None,
+    output_dir=None,
+):
+    token_dictionary_path = pathlib.Path(
+        token_dictionary_path
+        or DATA / "Geneformer_gc104M_token_dictionary.pkl"
+    )
+    median_dictionary_path = pathlib.Path(
+        median_dictionary_path
+        or DATA / "Geneformer_gc104M_gene_median.pkl"
+    )
+    model_dir = pathlib.Path(model_dir or GF_MODEL)
+    output_dir = pathlib.Path(output_dir or WP3)
+    token_dict = pickle.load(open(token_dictionary_path, "rb"))
+    med = pickle.load(open(median_dictionary_path, "rb"))
     ens = var["_ensembl"].astype(str).to_numpy()
     valid_idx = np.array(
         [i for i, e in enumerate(ens) if e in token_dict and e in med and med[e] > 0],
@@ -60,8 +81,9 @@ def geneformer_embeddings(X, var, obs, batch_size=8, max_genes=510, prefix="utri
     valid_med = np.array([med[e] for e in valid_ens], dtype=np.float64)
     Xv = X[:, valid_idx].tocsr()
     total_counts = np.asarray(X.sum(axis=1)).ravel().astype(float)
-    cls_id = int(token_dict["<cls>"])
-    eos_id = int(token_dict["<eos>"])
+    has_special_tokens = "<cls>" in token_dict and "<eos>" in token_dict
+    cls_id = int(token_dict["<cls>"]) if has_special_tokens else None
+    eos_id = int(token_dict["<eos>"]) if has_special_tokens else None
     sequences = []
     seq_meta = []
     for i in range(Xv.shape[0]):
@@ -72,20 +94,28 @@ def geneformer_embeddings(X, var, obs, batch_size=8, max_genes=510, prefix="utri
         scaled = vals / total * 10000.0 / valid_med[nz]
         order = np.argsort(-scaled, kind="stable")[:max_genes]
         tokens = [int(token_dict[valid_ens[j]]) for j in nz[order]]
-        sequences.append([cls_id] + tokens + [eos_id])
+        sequences.append(
+            ([cls_id] + tokens + [eos_id])
+            if has_special_tokens
+            else tokens
+        )
         seq_meta.append(
             {
                 "visible_gene_count": int(len(nz)),
                 "visible_count_fraction": float(vals.sum() / total_counts[i])
                 if total_counts[i] > 0
                 else np.nan,
-                "input_length": int(len(tokens) + 2),
+                "input_length": int(
+                    len(tokens) + (2 if has_special_tokens else 0)
+                ),
             }
         )
     pd.DataFrame(seq_meta, index=obs.index).to_csv(
-        WP3 / f"{prefix}_geneformer_sequence_metadata.csv"
+        output_dir / f"{prefix}_geneformer_sequence_metadata.csv"
     )
-    model = BertForMaskedLM.from_pretrained(GF_MODEL, local_files_only=True).eval()
+    model = BertForMaskedLM.from_pretrained(
+        model_dir, local_files_only=True
+    ).eval()
     pad_id = int(token_dict["<pad>"])
     order = np.argsort([len(s) for s in sequences], kind="stable")
     inv = np.empty_like(order)
@@ -103,8 +133,10 @@ def geneformer_embeddings(X, var, obs, batch_size=8, max_genes=510, prefix="utri
             for j, seq in enumerate(batch):
                 ids[j, : len(seq)] = torch.tensor(seq)
                 att[j, : len(seq)] = 1
-                if len(seq) > 2:
+                if has_special_tokens and len(seq) > 2:
                     pmask[j, 1 : len(seq) - 1] = 1
+                elif not has_special_tokens:
+                    pmask[j, : len(seq)] = 1
             out = model(input_ids=ids, attention_mask=att, output_hidden_states=True)
             h = out.hidden_states[-1]
             pooled = (h * pmask.unsqueeze(-1)).sum(1) / pmask.sum(1, keepdim=True).clamp(min=1)
@@ -118,6 +150,10 @@ def geneformer_embeddings(X, var, obs, batch_size=8, max_genes=510, prefix="utri
         "finite": bool(np.isfinite(embs).all()),
         "elapsed_s": time.time() - started,
         "max_genes": max_genes,
+        "model_dir": str(model_dir),
+        "token_dictionary": str(token_dictionary_path),
+        "median_dictionary": str(median_dictionary_path),
+        "special_tokens_used": has_special_tokens,
     }
     del model
     gc.collect()
@@ -125,14 +161,24 @@ def geneformer_embeddings(X, var, obs, batch_size=8, max_genes=510, prefix="utri
 
 
 def scgpt_embeddings(
-    X, var, obs, batch_size=16, max_length=1200, n_bins=51, prefix="utricle"
+    X,
+    var,
+    obs,
+    batch_size=16,
+    max_length=1200,
+    n_bins=51,
+    prefix="utricle",
+    model_dir=None,
+    output_dir=None,
 ):
     import json
     from wp2_scgpt_embed import instantiate_model
     from scgpt.model import TransformerModel  # noqa
 
-    vocab = json.load(open(SC_MODEL / "vocab.json", encoding="utf-8"))
-    args = json.load(open(SC_MODEL / "args.json", encoding="utf-8"))
+    model_dir = pathlib.Path(model_dir or SC_MODEL)
+    output_dir = pathlib.Path(output_dir or WP3)
+    vocab = json.load(open(model_dir / "vocab.json", encoding="utf-8"))
+    args = json.load(open(model_dir / "args.json", encoding="utf-8"))
     symbols = var["_symbol"].astype(str).to_numpy()
     valid_idx = np.array([i for i, s in enumerate(symbols) if s in vocab], dtype=np.int64)
     valid_sym = symbols[valid_idx]
@@ -174,9 +220,9 @@ def scgpt_embeddings(
             }
         )
     pd.DataFrame(seq_meta, index=obs.index).to_csv(
-        WP3 / f"{prefix}_scgpt_sequence_metadata.csv"
+        output_dir / f"{prefix}_scgpt_sequence_metadata.csv"
     )
-    model = instantiate_model(vocab, args)
+    model = instantiate_model(vocab, args, model_dir=model_dir)
     pad_id = int(vocab[args["pad_token"]])
     pad_val = float(args["pad_value"])
     order = np.argsort([len(x[0]) for x in cells], kind="stable")
@@ -209,6 +255,7 @@ def scgpt_embeddings(
         "elapsed_s": time.time() - started,
         "max_length": max_length,
         "n_bins": n_bins,
+        "model_dir": str(model_dir),
     }
     del model
     gc.collect()

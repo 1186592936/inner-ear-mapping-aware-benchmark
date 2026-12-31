@@ -1,16 +1,13 @@
 cff-version: 1.2.0
 message: "Please cite the associated manuscript and archived software release."
-title: "Mapping-aware representability and label-transfer benchmarking of single-cell foundation models in the inner ear"
+title: "MAFM-Audit: Mapping-aware evaluation of single-cell foundation models"
 type: software
-version: 0.1.1
-date-released: 2026-12-28
+version: 0.2.0
+date-released: 2026-12-31
 authors:
-  - name: "Inner-ear foundation-model benchmark contributors"
-repository-code: "https://github.com/1186592936/inner-ear-map-audit"
+  - name: "MAFM-Audit contributors"
+repository-code: "https://github.com/1186592936/inner-ear-mapping-aware-benchmark"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25696669"
-    description: "Version 0.1.1"
-  - type: doi
     value: "10.5281/zenodo.25692986"
-    description: "Concept DOI for all versions"
+    description: "Concept DOI for archived releases; v0.2.0 package is identified by its GitHub Release assets and SHA-256 manifest"

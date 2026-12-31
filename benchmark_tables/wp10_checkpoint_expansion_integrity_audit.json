@@ -1,0 +1,110 @@
+{
+  "inventory": {
+    "rows": 5,
+    "families": [
+      "Geneformer",
+      "scGPT"
+    ],
+    "status": "PASS"
+  },
+  "embeddings": {
+    "mouse301": {
+      "Geneformer-V1-10M": {
+        "path": "C:\\Users\\11865\\Documents\\ChatGPT\\12241\\work\\wp2\\geneformer_v1_10m_embeddings_ncbi301.npy",
+        "rows": 301,
+        "dimensions": 256,
+        "finite": true,
+        "expected_rows": 301,
+        "status": "PASS"
+      },
+      "Geneformer-V2-104M": {
+        "path": "C:\\Users\\11865\\Documents\\ChatGPT\\12241\\work\\wp2\\geneformer_v2_104m_embeddings_ncbi301.npy",
+        "rows": 301,
+        "dimensions": 768,
+        "finite": true,
+        "expected_rows": 301,
+        "status": "PASS"
+      },
+      "Geneformer-V2-316M": {
+        "path": "C:\\Users\\11865\\Documents\\ChatGPT\\12241\\work\\wp2\\geneformer_v2_316m_embeddings_ncbi301.npy",
+        "rows": 301,
+        "dimensions": 1152,
+        "finite": true,
+        "expected_rows": 301,
+        "status": "PASS"
+      },
+      "scGPT whole-human": {
+        "path": "C:\\Users\\11865\\Documents\\ChatGPT\\12241\\work\\wp2\\scgpt_whole_human_embeddings_ncbi301.npy",
+        "rows": 301,
+        "dimensions": 512,
+        "finite": true,
+        "expected_rows": 301,
+        "status": "PASS"
+      },
+      "scGPT brain": {
+        "path": "C:\\Users\\11865\\Documents\\ChatGPT\\12241\\work\\wp2\\scgpt_brain_embeddings_ncbi301.npy",
+        "rows": 301,
+        "dimensions": 512,
+        "finite": true,
+        "expected_rows": 301,
+        "status": "PASS"
+      }
+    },
+    "human1677": {
+      "Geneformer-V1-10M": {
+        "path": "C:\\Users\\11865\\Documents\\ChatGPT\\12241\\work\\wp10_checkpoint_expansion\\embeddings\\geneformer_v1_10m_human1677_embeddings.npy",
+        "rows": 1677,
+        "dimensions": 256,
+        "finite": true,
+        "expected_rows": 1677,
+        "status": "PASS"
+      },
+      "Geneformer-V2-104M": {
+        "path": "C:\\Users\\11865\\Documents\\ChatGPT\\12241\\work\\wp3\\gse207817_raw\\geneformer_embeddings.npy",
+        "rows": 1677,
+        "dimensions": 768,
+        "finite": true,
+        "expected_rows": 1677,
+        "status": "PASS"
+      },
+      "Geneformer-V2-316M": {
+        "path": "C:\\Users\\11865\\Documents\\ChatGPT\\12241\\work\\wp10_checkpoint_expansion\\embeddings\\geneformer_v2_316m_human1677_embeddings.npy",
+        "rows": 1677,
+        "dimensions": 1152,
+        "finite": true,
+        "expected_rows": 1677,
+        "status": "PASS"
+      },
+      "scGPT whole-human": {
+        "path": "C:\\Users\\11865\\Documents\\ChatGPT\\12241\\work\\wp3\\gse207817_raw\\scgpt_embeddings.npy",
+        "rows": 1677,
+        "dimensions": 512,
+        "finite": true,
+        "expected_rows": 1677,
+        "status": "PASS"
+      },
+      "scGPT brain": {
+        "path": "C:\\Users\\11865\\Documents\\ChatGPT\\12241\\work\\wp10_checkpoint_expansion\\embeddings\\scgpt_brain_human1677_embeddings.npy",
+        "rows": 1677,
+        "dimensions": 512,
+        "finite": true,
+        "expected_rows": 1677,
+        "status": "PASS"
+      }
+    }
+  },
+  "metrics": {
+    "mouse_rows": 10,
+    "human_rows": 40,
+    "finite": true,
+    "in_unit_interval": true,
+    "status": "PASS"
+  },
+  "paired_bootstrap": {
+    "rows": 24,
+    "finite": true,
+    "ordered_intervals": true,
+    "status": "PASS"
+  },
+  "status": "PASS"
+}
