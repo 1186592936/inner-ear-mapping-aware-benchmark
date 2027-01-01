@@ -12,7 +12,18 @@ The figure palette follows a reference-guided yellow–orange–wine–purple–
 
 ## One-line report generation
 
-From an installed environment:
+Run the bundled, deterministic standard test set after installation:
+
+```powershell
+mafm-audit demo --output report-demo
+```
+
+The command materializes the versioned synthetic inputs under
+`report-demo/_demo_input`, writes JSON, CSV, Markdown and SHA-256 outputs, and
+exits non-zero if any required evidence is absent. It does not download or
+redistribute patient data or model weights.
+
+For a completed analysis root:
 
 ```powershell
 mafm-audit --root <analysis-root> --output <report-directory> --strict
@@ -52,12 +63,22 @@ The command writes:
 - `expanded_checkpoint_human1677_metrics.csv`, `expanded_checkpoint_mouse301_metrics.csv` and `expanded_checkpoint_paired_bootstrap.csv`: five-checkpoint frozen-transfer results for Geneformer-V1-10M, Geneformer-V2-104M, Geneformer-V2-316M, scGPT whole-human and scGPT brain;
 - `checkpoint_inventory.csv`: checkpoint family, scale, official pretraining scope, source, license terms, input ceiling and file hashes;
 - `audit_report.md`: human-readable report.
+- `environment_manifest.json`: Python, platform, dependency versions and
+  SHA-256 digests for every executable MAFM-Audit module.
 
 Strict mode exits with status 2 when any required evidence table is missing. Non-strict mode records missing evidence as an explicit warning and never silently substitutes data.
 
 ## Software method contribution
 
-MAFM-Audit formalizes four objects: the declared mapping estimand, expression-weighted visibility, a domain-aware evaluation envelope and a schema-validated evidence report. The reference test suite checks strict/non-strict behavior, schema conformance, output completeness and SHA-256 verification. GitHub Actions installs the package, runs the tests, exercises both command names and builds wheel and source distributions in a fresh environment.
+MAFM-Audit formalizes four objects: the declared mapping estimand,
+expression-weighted visibility, a domain-aware evaluation envelope and a
+schema-validated evidence report. Version 0.3.0 adds an installed-package
+`demo` command using a bundled synthetic standard fixture and emits an
+environment manifest. The reference test suite checks strict/non-strict
+behavior, schema conformance, output completeness, demo execution and SHA-256
+verification. GitHub Actions installs the package, runs the tests, exercises
+all command interfaces and builds wheel and source distributions in a fresh
+environment.
 
 The report contract is defined in `REPORTING_STANDARD.md`. The public benchmark tables and synthetic package fixture are the release test material. Actual input data, models and embeddings remain under their upstream terms.
 
@@ -75,7 +96,14 @@ Original software is MIT licensed. GEO/gEAR datasets and Geneformer/scGPT checkp
 
 ## Archival release
 
-Run `release/make_manifest.py` to regenerate SHA-256 manifests. The public repository is <https://github.com/1186592936/inner-ear-mapping-aware-benchmark>. MAFM-Audit v0.2.0 is identified by its GitHub Release assets and SHA-256 manifest. The concept DOI <https://doi.org/10.5281/zenodo.25692986> resolves archived versions. The v0.1.1 record remains at <https://doi.org/10.5281/zenodo.25696669>; the v0.1.0 record remains at <https://doi.org/10.5281/zenodo.25692987>.
+Run `release/make_manifest.py` to regenerate SHA-256 manifests. The public
+repository is
+<https://github.com/1186592936/inner-ear-mapping-aware-benchmark>. MAFM-Audit
+v0.3.0 is identified by its immutable Git tag, GitHub Release assets and
+SHA-256 manifest. The concept DOI
+<https://doi.org/10.5281/zenodo.25692986> resolves archived versions. Earlier
+records remain at <https://doi.org/10.5281/zenodo.25696669> (v0.1.1) and
+<https://doi.org/10.5281/zenodo.25692987> (v0.1.0).
 
 ## R figure reproduction
 

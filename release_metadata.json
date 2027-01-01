@@ -1,6 +1,6 @@
 {
-  "release_version": "0.2.0",
-  "frozen_date": "2026-12-31",
+  "release_version": "0.3.0",
+  "frozen_date": "2027-01-01",
   "benchmark_tables": 89,
   "models_hashed": 16,
   "license": "MIT for MAFM-Audit software; public data and model weights retain source terms",
@@ -8,5 +8,7 @@
   "checkpoint_count": 5,
   "checkpoint_families": 2,
   "clean_environment_checksum_files": 58,
-  "unit_tests": 3
+  "unit_tests": 4,
+  "bundled_demo_command": "mafm-audit demo --output report-demo",
+  "environment_manifest": true
 }

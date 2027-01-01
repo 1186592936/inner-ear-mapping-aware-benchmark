@@ -6,13 +6,16 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import platform
 import pathlib
 import shutil
 import sys
+from importlib import metadata
 
 import pandas as pd
 
 from . import __version__
+from .demo_fixture import write_demo_fixture
 from .report_schema import report_json_schema
 
 
@@ -402,6 +405,35 @@ def write_checksums(directory: pathlib.Path) -> None:
     )
 
 
+def write_environment_manifest(directory: pathlib.Path) -> None:
+    """Record the runtime and executable source without exposing credentials."""
+
+    package_dir = pathlib.Path(__file__).resolve().parent
+    module_hashes = {
+        path.name: sha256(path)
+        for path in sorted(package_dir.glob("*.py"), key=lambda item: item.name)
+    }
+    packages = {}
+    for name in ("pandas", "jsonschema", "numpy"):
+        try:
+            packages[name] = metadata.version(name)
+        except metadata.PackageNotFoundError:
+            packages[name] = None
+    manifest = {
+        "software": "MAFM-Audit",
+        "tool_version": __version__,
+        "python": platform.python_version(),
+        "implementation": platform.python_implementation(),
+        "platform": platform.platform(),
+        "machine": platform.machine(),
+        "packages": packages,
+        "module_sha256": module_hashes,
+    }
+    (directory / "environment_manifest.json").write_text(
+        json.dumps(manifest, indent=2, sort_keys=True), encoding="utf-8"
+    )
+
+
 def generate_report(
     root: pathlib.Path, output: pathlib.Path, strict: bool = False
 ) -> dict:
@@ -570,6 +602,7 @@ def generate_report(
     (output / "audit_report.md").write_text(
         "\n".join(lines) + "\n", encoding="utf-8"
     )
+    write_environment_manifest(output)
     write_checksums(output)
     if strict and errors:
         raise RuntimeError("; ".join(errors))
@@ -577,6 +610,32 @@ def generate_report(
 
 
 def main(argv=None) -> None:
+    raw_args = list(sys.argv[1:] if argv is None else argv)
+    if raw_args and raw_args[0] == "demo":
+        demo_parser = argparse.ArgumentParser(
+            prog="mafm-audit demo",
+            description="Generate a schema-validated report from the bundled synthetic fixture.",
+        )
+        demo_parser.add_argument("--output", required=True, help="Report output directory")
+        demo_args = demo_parser.parse_args(raw_args[1:])
+        output = pathlib.Path(demo_args.output).resolve()
+        output.mkdir(parents=True, exist_ok=True)
+        root = write_demo_fixture(output / "_demo_input")
+        report = generate_report(root, output, strict=True)
+        print(
+            json.dumps(
+                {
+                    "output": str(output),
+                    "status": report["status"],
+                    "tables": len(report["evidence_tables"]),
+                    "schema_version": report["schema_version"],
+                    "input_mode": "bundled_synthetic_fixture_v1",
+                },
+                indent=2,
+            )
+        )
+        return
+
     parser = argparse.ArgumentParser(
         prog="mafm-audit",
         description="Generate a schema-validated mapping-aware foundation-model audit report.",

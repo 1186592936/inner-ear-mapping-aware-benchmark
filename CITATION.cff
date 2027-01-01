@@ -2,12 +2,12 @@ cff-version: 1.2.0
 message: "Please cite the associated manuscript and archived software release."
 title: "MAFM-Audit: Mapping-aware evaluation of single-cell foundation models"
 type: software
-version: 0.2.0
-date-released: 2026-12-31
+version: 0.3.0
+date-released: 2027-01-01
 authors:
   - name: "MAFM-Audit contributors"
 repository-code: "https://github.com/1186592936/inner-ear-mapping-aware-benchmark"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25692986"
-    description: "Concept DOI for archived releases; v0.2.0 package is identified by its GitHub Release assets and SHA-256 manifest"
+    description: "Concept DOI for archived releases; v0.3.0 is identified by its Git tag, release assets and SHA-256 manifest"

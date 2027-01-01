@@ -9,7 +9,7 @@ import unittest
 import jsonschema
 import pandas as pd
 
-from mafm_audit.cli import generate_report
+from mafm_audit.cli import generate_report, main
 
 
 REQUIRED = {
@@ -87,7 +87,7 @@ class MafmAuditTests(unittest.TestCase):
             schema = json.loads((output / "report_schema.json").read_text())
             jsonschema.validate(saved, schema)
             self.assertEqual(saved["errors"], [])
-            self.assertEqual(saved["tool_version"], "0.2.0")
+            self.assertEqual(saved["tool_version"], "0.3.0")
             indexed = pd.read_csv(output / "standard_report_index.csv")
             self.assertTrue(
                 indexed.loc[
@@ -117,6 +117,24 @@ class MafmAuditTests(unittest.TestCase):
             report = generate_report(root, output, strict=False)
             self.assertEqual(report["status"], "PASS_WITH_WARNINGS")
             self.assertTrue(report["errors"])
+
+    def test_bundled_demo_command_is_one_call_and_checksummed(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = pathlib.Path(directory) / "demo_report"
+            main(["demo", "--output", str(output)])
+            saved = json.loads((output / "audit_report.json").read_text())
+            schema = json.loads((output / "report_schema.json").read_text())
+            jsonschema.validate(saved, schema)
+            self.assertEqual(saved["status"], "PASS_WITH_WARNINGS")
+            self.assertEqual(saved["errors"], [])
+            self.assertTrue((output / "_demo_input").is_dir())
+            self.assertTrue((output / "environment_manifest.json").is_file())
+            checksum_names = {
+                line.split("  ", 1)[1]
+                for line in (output / "SHA256SUMS.txt").read_text().splitlines()
+            }
+            self.assertIn("environment_manifest.json", checksum_names)
+            self.assertIn("audit_report.json", checksum_names)
 
 
 if __name__ == "__main__":

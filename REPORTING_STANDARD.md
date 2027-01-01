@@ -1,6 +1,7 @@
 # Mapping-aware foundation-model reporting standard
 
-Version 1.0.0, frozen 2026-12-31. Inner-ear cohorts remain the primary
+Version 1.1.0, frozen 2027-01-01. The report schema remains
+`mafm-audit-report/1.0` for backward compatibility. Inner-ear cohorts remain the primary
 biological validation setting; heart and peripheral-blood cohorts are
 cross-tissue portability tests.
 
@@ -12,6 +13,13 @@ The executable report contract is `mafm-audit-report/1.0`. Run:
 mafm-audit --root <analysis-root> --output <report-directory> --strict
 ```
 
+An installed copy can exercise the complete contract against the bundled
+synthetic standard fixture with one command:
+
+```powershell
+mafm-audit demo --output <report-directory>
+```
+
 The command validates required evidence, copies frozen tables with role
 metadata, and writes:
 
@@ -21,6 +29,8 @@ metadata, and writes:
 - standardized CSV bundles for mapping, benchmark, module, risk and
   cross-tissue evidence;
 - `audit_report.md`, a human-readable interpretation;
+- `environment_manifest.json`, recording the Python runtime, dependency
+  versions and SHA-256 digests of the executable package modules;
 - `SHA256SUMS.txt`, covering every generated report file.
 
 The machine-readable fields are mandatory whether tables are produced by the
@@ -127,8 +137,8 @@ Invalid conclusions:
 ## Software contribution language
 
 The software contribution is the combination of the reporting contract,
-source-verified evidence inventory, reproducible command interface and
-machine-readable outputs. Claims of general utility require external
-execution on at least one non-development dataset. A command completing
-without errors is insufficient without the accompanying required-field,
-checksum and statistical audits.
+source-verified evidence inventory, reproducible command interface,
+machine-readable outputs and bundled executable standard fixture. Claims of
+general utility require external execution on at least one non-development
+dataset. A command completing without errors is insufficient without the
+accompanying required-field, checksum, environment and statistical audits.
