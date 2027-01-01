@@ -100,7 +100,8 @@ Run `release/make_manifest.py` to regenerate SHA-256 manifests. The public
 repository is
 <https://github.com/1186592936/inner-ear-mapping-aware-benchmark>. MAFM-Audit
 v0.3.0 is identified by its immutable Git tag, GitHub Release assets and
-SHA-256 manifest. The concept DOI
+SHA-256 manifest. The version-specific archive DOI is
+<https://doi.org/10.5281/zenodo.25871017>. The concept DOI
 <https://doi.org/10.5281/zenodo.25692986> resolves archived versions. Earlier
 records remain at <https://doi.org/10.5281/zenodo.25696669> (v0.1.1) and
 <https://doi.org/10.5281/zenodo.25692987> (v0.1.0).
