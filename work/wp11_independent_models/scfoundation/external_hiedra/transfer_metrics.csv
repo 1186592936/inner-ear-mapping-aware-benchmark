@@ -1,0 +1,2 @@
+model,target,evaluation,n,accuracy,balanced_accuracy,macro_f1,hair_recall,supporting_recall
+scFoundation,hiedra,source_GSE207817_to_hiedra,2692,0.9491084695393759,0.8743119266055046,0.912662456606997,0.7486238532110092,1.0

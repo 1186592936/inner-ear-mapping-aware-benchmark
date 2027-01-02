@@ -1,0 +1,4 @@
+model,target,evaluation,held_out,raw_sample,n,accuracy,balanced_accuracy,macro_f1,hair_recall,supporting_recall
+scFoundation,luca,leave_one_donor_proxy_out_target_fit,donor_proxy:scCtrl-1,GSM7805922_control_1,2031,0.9212210733628754,0.7868597650323294,0.8269611706319624,0.5923566878980892,0.9813628421665695
+scFoundation,luca,leave_one_donor_proxy_out_target_fit,donor_proxy:scGent-2,GSM7805925_treated_2,2302,0.9874022589052998,0.7317318281938325,0.7510469691036901,0.46875,0.9947136563876652
+scFoundation,luca,leave_one_donor_proxy_out_target_fit,donor_proxy:scUntr-2,GSM7805921_time0_2,958,0.884133611691023,0.9364988558352403,0.7671717868379739,1.0,0.8729977116704806

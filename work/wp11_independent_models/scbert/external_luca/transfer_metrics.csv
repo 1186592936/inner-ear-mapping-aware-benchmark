@@ -1,0 +1,2 @@
+model,target,evaluation,n,accuracy,balanced_accuracy,macro_f1,hair_recall,supporting_recall
+scBERT,luca,source_GSE207817_to_luca,5291,0.7990927990927991,0.6097785889591097,0.5606084930818294,0.38372093023255816,0.8358362476856613

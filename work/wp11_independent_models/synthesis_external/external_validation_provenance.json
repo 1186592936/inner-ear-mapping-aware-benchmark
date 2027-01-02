@@ -1,0 +1,42 @@
+{
+  "release_version": "0.5.0",
+  "targets": {
+    "hiedra": {
+      "n": 2692,
+      "labels": "author-provided Hair and Supporting classes",
+      "input_boundary": "count-like expm1 back-transform of stored normalized values"
+    },
+    "luca": {
+      "n": 5291,
+      "labels": "author labels reconciled to deposited specimen records",
+      "input_boundary": "integer raw UMI",
+      "operational_donor_proxies": 3,
+      "target_fitted_holdout": "leave-one-donor-proxy-out sensitivity analysis"
+    }
+  },
+  "models": {
+    "UCE_4layer": {
+      "checkpoint_sha256": "acb28f3f0a1d803e4a4ffe891b9bab38bf93c84762dc06b2452f0d515da91560",
+      "token_sha256": "07397ab3828502fb7d0bab658125c47f145f989f384db8f55fe106f6826b2a54"
+    },
+    "scFoundation": {
+      "repository_commit": "cb434153a1acfacd215eefc956ea445f7cc39cc3",
+      "checkpoint_sha256": "9f40bf324d3d0084c4b288d06f5af4fddd12206e2a3f022551d12e89e33a0ea9"
+    },
+    "scBERT": {
+      "repository_commit": "cbf8b4eb68bb3a17dce9aad7250b5d027fe1f2b6",
+      "checkpoint_sha256": "aa27109136580b24a1b985f63d0ba31f22490d09e71b13d1793cbff38619dfe3",
+      "vocabulary_commit": "88256813cc7cdd241c02798c35b6477369f883c0",
+      "readout": "declared frozen mean-plus-CLS encoding",
+      "mirror_boundary": "byte-identical community mirror; upstream authenticity not independently authenticated by Tencent"
+    }
+  },
+  "independent_recompute": {
+    "python": "3.12.16",
+    "scikit_learn": "1.10.0",
+    "environment": "work/venv_wp11_clean",
+    "rows": 6,
+    "donor_proxy_summaries": 3,
+    "maximum_absolute_difference": 0.0
+  }
+}

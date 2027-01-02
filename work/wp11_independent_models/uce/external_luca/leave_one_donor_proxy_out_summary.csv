@@ -1,0 +1,2 @@
+model,target,n_donor_proxies,donor_macro_balanced_accuracy,donor_ba_sd,donor_ba_min,donor_ba_max
+UCE4layer,luca,3,0.7799916476631482,0.1551519788854641,0.6540473568281938,0.9533071809959681

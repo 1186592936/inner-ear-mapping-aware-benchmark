@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "targets": [
+    "HIEDRA fetal vestibular",
+    "Luca adult utricle raw UMI"
+  ],
+  "target_label_used_for_source_training": false,
+  "models": [
+    "HVG2000_logistic",
+    "UCE_4layer",
+    "geneformer",
+    "scANVI_source_trained",
+    "scBERT",
+    "scFoundation",
+    "scgpt"
+  ],
+  "n_hiedra": 2692,
+  "n_luca": 5291
+}

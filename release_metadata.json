@@ -1,22 +1,29 @@
 {
-  "release_version": "0.4.0",
+  "release_version": "0.5.0",
   "software_version": "0.3.0",
-  "frozen_date": "2027-01-02",
-  "benchmark_tables": 89,
-  "models_hashed": 16,
+  "frozen_date": "2027-01-03",
+  "benchmark_tables": 95,
+  "models_hashed": 22,
   "license": "MIT for MAFM-Audit software; public data and model weights retain source terms",
   "report_schema": "mafm-audit-report/1.0",
   "zenodo_concept_doi": "10.5281/zenodo.25692986",
   "zenodo_previous_version_doi": "10.5281/zenodo.25871017",
-  "zenodo_version_doi": "10.5281/zenodo.25893964",
-  "checkpoint_count": 5,
-  "checkpoint_families": 2,
+  "zenodo_previous_extension_doi": "10.5281/zenodo.25893964",
+  "zenodo_version_doi": null,
+  "checkpoint_count": 8,
+  "checkpoint_families": 5,
   "clean_environment_checksum_files": 58,
   "unit_tests": 4,
   "bundled_demo_command": "mafm-audit demo --output report-demo",
   "environment_manifest": true,
-  "benchmark_extension": "eight-checkpoints-five-families-three-complete-transcriptomes",
+  "benchmark_extension": "eight-checkpoints-five-families-three-complete-transcriptomes-independent-external-validation",
   "independent_families_added": ["scFoundation", "scBERT", "UCE-4layer"],
   "third_complete_tissue": "human liver",
-  "independent_environment_recomputed": ["scFoundation", "UCE"]
+  "external_validation_cohorts": [
+    "HIEDRA fetal vestibular author labels",
+    "Luca adult utricle integer raw UMI"
+  ],
+  "external_validation_models": ["UCE-4layer", "scFoundation", "scBERT frozen mean-plus-CLS"],
+  "independent_environment_recomputed": ["scFoundation", "UCE", "scBERT"],
+  "external_metric_recompute_max_abs_diff": 0.0
 }

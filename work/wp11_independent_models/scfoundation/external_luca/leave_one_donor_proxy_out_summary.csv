@@ -1,0 +1,2 @@
+model,target,n_donor_proxies,donor_macro_balanced_accuracy,donor_ba_sd,donor_ba_min,donor_ba_max
+scFoundation,luca,3,0.8183634830204674,0.10595634519735644,0.7317318281938325,0.9364988558352403

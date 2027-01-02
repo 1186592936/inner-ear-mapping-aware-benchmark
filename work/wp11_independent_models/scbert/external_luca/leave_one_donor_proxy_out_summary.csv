@@ -1,0 +1,2 @@
+model,target,n_donor_proxies,donor_macro_balanced_accuracy,donor_ba_sd,donor_ba_min,donor_ba_max
+scBERT,luca,3,0.59392850992959,0.04283412714880258,0.5490088105726872,0.6343167701863355

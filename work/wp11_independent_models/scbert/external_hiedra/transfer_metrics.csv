@@ -1,0 +1,2 @@
+model,target,evaluation,n,accuracy,balanced_accuracy,macro_f1,hair_recall,supporting_recall
+scBERT,hiedra,source_GSE207817_to_hiedra,2692,0.30052005943536403,0.5601120402695462,0.29303478944259764,0.9963302752293578,0.12389380530973451

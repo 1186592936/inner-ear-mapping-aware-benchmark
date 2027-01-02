@@ -10,6 +10,35 @@ The repository contains analysis code, configuration, benchmark tables, checksum
 The `figures_schematics/` directory contains the editable draw.io sources and rendered previews for the technical roadmap and graphical abstract.
 The figure palette follows a reference-guided yellow–orange–wine–purple–cyan–green system; every figure label remains black or white.
 
+## v0.5.0 benchmark extension: independent-family external validation
+
+The 2027-01-03 benchmark extension adds source-trained external validation
+for UCE 4-layer, scFoundation and frozen scBERT on two author-labelled human
+vestibular cohorts. HIEDRA contributes 2,692 fetal vestibular Hair and
+Supporting cells. Luca contributes 5,291 adult utricle integer-UMI cells
+reconciled to three deposited specimens and operational donor proxies.
+Source classifiers use identical labels, features and split logic across
+model families. Target labels remain unused for source transfer. Luca
+leave-one-donor-proxy-out target fits are reported separately as sensitivity
+analyses.
+
+| Model | HIEDRA BA (%) | HIEDRA Hair recall (%) | Luca source BA (%) | Luca Hair recall (%) | Luca donor-proxy fit BA (%) |
+|---|---:|---:|---:|---:|---:|
+| UCE 4-layer | 91.24 | 82.75 | 74.37 | 48.84 | 78.00 |
+| scFoundation | 87.43 | 74.86 | 75.40 | 51.16 | 81.84 |
+| scBERT frozen mean-plus-CLS | 56.01 | 99.63 | 60.98 | 38.37 | 59.39 |
+
+The frozen scBERT result characterizes the declared mean-plus-CLS readout
+with the community checkpoint mirror. HIEDRA inputs are count-like
+expm1 back-transforms of stored normalized values; Luca inputs are integer
+raw UMIs. A separate Python 3.12.16 / scikit-learn 1.10.0 environment exactly
+reproduced all six source-transfer rows and all three Luca donor-proxy
+summaries, with maximum absolute difference 0.0. Aggregate results are in
+`benchmark_tables/independent_family_external_validation_metrics.csv`,
+`benchmark_tables/independent_family_external_validation_luca_donor_proxy.csv`
+and `benchmark_tables/external_independent_environment_recompute.json`.
+Scripts are under `scripts/wp11_*`.
+
 ## v0.4.0 benchmark extension: independent families and third tissue
 
 The 2027-01-02 benchmark extension adds three independent model families on

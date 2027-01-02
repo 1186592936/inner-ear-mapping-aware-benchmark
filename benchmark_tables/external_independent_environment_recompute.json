@@ -1,0 +1,99 @@
+{
+  "environment": "work/venv_wp11_clean",
+  "python": "3.12.16",
+  "sklearn": "1.10.0",
+  "recomputations": [
+    {
+      "model": "UCE4layer",
+      "target": "hiedra",
+      "n_original": 2692,
+      "n_recomputed": 2692,
+      "metrics_exact": true,
+      "max_abs_diff": 0.0,
+      "differences": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "hair_recall": 0.0
+      }
+    },
+    {
+      "model": "UCE4layer",
+      "target": "luca",
+      "n_original": 5291,
+      "n_recomputed": 5291,
+      "metrics_exact": true,
+      "max_abs_diff": 0.0,
+      "differences": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "hair_recall": 0.0
+      },
+      "donor_proxy_summary_exact": true,
+      "donor_proxy_max_abs_diff": 0.0
+    },
+    {
+      "model": "scFoundation",
+      "target": "hiedra",
+      "n_original": 2692,
+      "n_recomputed": 2692,
+      "metrics_exact": true,
+      "max_abs_diff": 0.0,
+      "differences": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "hair_recall": 0.0
+      }
+    },
+    {
+      "model": "scFoundation",
+      "target": "luca",
+      "n_original": 5291,
+      "n_recomputed": 5291,
+      "metrics_exact": true,
+      "max_abs_diff": 0.0,
+      "differences": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "hair_recall": 0.0
+      },
+      "donor_proxy_summary_exact": true,
+      "donor_proxy_max_abs_diff": 0.0
+    },
+    {
+      "model": "scBERT",
+      "target": "hiedra",
+      "n_original": 2692,
+      "n_recomputed": 2692,
+      "metrics_exact": true,
+      "max_abs_diff": 0.0,
+      "differences": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "hair_recall": 0.0
+      }
+    },
+    {
+      "model": "scBERT",
+      "target": "luca",
+      "n_original": 5291,
+      "n_recomputed": 5291,
+      "metrics_exact": true,
+      "max_abs_diff": 0.0,
+      "differences": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "macro_f1": 0.0,
+        "hair_recall": 0.0
+      },
+      "donor_proxy_summary_exact": true,
+      "donor_proxy_max_abs_diff": 0.0
+    }
+  ],
+  "all_exact": true,
+  "status": "PASS"
+}

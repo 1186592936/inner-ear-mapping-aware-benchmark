@@ -1,0 +1,2 @@
+model,target,evaluation,n,accuracy,balanced_accuracy,macro_f1,hair_recall,supporting_recall
+scFoundation,luca,source_GSE207817_to_luca,5291,0.9569079569079569,0.7539624825976089,0.8178424269073312,0.5116279069767442,0.9962970582184736

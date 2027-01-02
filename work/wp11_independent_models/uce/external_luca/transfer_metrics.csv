@@ -1,0 +1,2 @@
+model,target,evaluation,n,accuracy,balanced_accuracy,macro_f1,hair_recall,supporting_recall
+UCE4layer,luca,source_GSE207817_to_luca,5291,0.9574749574749575,0.7436717490419715,0.814260071005474,0.4883720930232558,0.9989714050606872
