@@ -12,6 +12,8 @@ The figure palette follows a reference-guided yellow–orange–wine–purple–
 
 ## v0.5.0 benchmark extension: independent-family external validation
 
+Version-specific archive DOI: <https://doi.org/10.5281/zenodo.25903817>.
+
 The 2027-01-03 benchmark extension adds source-trained external validation
 for UCE 4-layer, scFoundation and frozen scBERT on two author-labelled human
 vestibular cohorts. HIEDRA contributes 2,692 fetal vestibular Hair and
@@ -177,6 +179,8 @@ SHA-256 manifest. The version-specific archive DOI is
 <https://doi.org/10.5281/zenodo.25692986> resolves archived versions. Earlier
 records remain at <https://doi.org/10.5281/zenodo.25696669> (v0.1.1) and
 <https://doi.org/10.5281/zenodo.25692987> (v0.1.0).
+The v0.5.0 external-validation extension is archived at
+<https://doi.org/10.5281/zenodo.25903817>.
 
 ## R figure reproduction
 

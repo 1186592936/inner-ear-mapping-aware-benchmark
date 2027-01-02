@@ -17,3 +17,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25893964"
     description: "Version-specific archive record for the v0.4.0 independent-family and human-liver benchmark extension"
+  - type: doi
+    value: "10.5281/zenodo.25903817"
+    description: "Version-specific archive record for the v0.5.0 independent-family external-validation benchmark extension"
