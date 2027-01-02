@@ -15,6 +15,9 @@ The figure palette follows a reference-guided yellow–orange–wine–purple–
 The 2027-01-02 benchmark extension adds three independent model families on
 the same 1,677 GSE207817 raw-UMI human utricle cells:
 
+- version-specific archive DOI: <https://doi.org/10.5281/zenodo.25893964>;
+- concept DOI: <https://doi.org/10.5281/zenodo.25692986>;
+
 - scFoundation official public checkpoint (`genbio-ai/scFoundation`);
 - scBERT byte-identical community checkpoint with documented upstream
   authentication boundary;

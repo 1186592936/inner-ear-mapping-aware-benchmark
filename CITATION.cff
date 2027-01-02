@@ -14,3 +14,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25871017"
     description: "Version-specific archive record for MAFM-Audit v0.3.0"
+  - type: doi
+    value: "10.5281/zenodo.25893964"
+    description: "Version-specific archive record for the v0.4.0 independent-family and human-liver benchmark extension"

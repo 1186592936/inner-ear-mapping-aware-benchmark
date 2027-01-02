@@ -8,6 +8,7 @@
   "report_schema": "mafm-audit-report/1.0",
   "zenodo_concept_doi": "10.5281/zenodo.25692986",
   "zenodo_previous_version_doi": "10.5281/zenodo.25871017",
+  "zenodo_version_doi": "10.5281/zenodo.25893964",
   "checkpoint_count": 5,
   "checkpoint_families": 2,
   "clean_environment_checksum_files": 58,
