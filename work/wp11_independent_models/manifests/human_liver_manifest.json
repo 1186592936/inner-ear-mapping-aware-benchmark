@@ -1,0 +1,50 @@
+{
+  "dataset": "MacParland et al. human liver CELLxGENE asset",
+  "source_url": "https://datasets.cellxgene.cziscience.com/9681a962-f2d0-4d53-8127-7ac87f2bd799.h5ad",
+  "source_path": "F:\\20270101\u6295\u7a3f\u751f\u4fe1\u6742\u5fd7\\work\\data\\external_cross_organ\\liver_macparland_8444.h5ad",
+  "source_bytes": 65380528,
+  "source_sha256": "9d9c24983830f1948033c4fcf0c139e735e35e05db50e3778f64c7f8b3db7bee",
+  "n_cells": 8444,
+  "n_genes": 32088,
+  "raw_integer_counts": true,
+  "label_column": "BroadCellType",
+  "donor_column": "donor_id",
+  "n_donors": 5,
+  "author_label_counts_full": {
+    "Hepatocyte": 3498,
+    "T/NK-cell": 2306,
+    "Kupffer": 1148,
+    "Endothelial": 879,
+    "B-cell": 419,
+    "Cholangiocyte": 121,
+    "Erythroid": 53,
+    "Stellate": 20
+  },
+  "admissible_classes_ge100": [
+    "B-cell",
+    "Cholangiocyte",
+    "Endothelial",
+    "Hepatocyte",
+    "Kupffer",
+    "T/NK-cell"
+  ],
+  "benchmark_sampling": "round-robin donor-stratified; up to 100 cells per broad class",
+  "benchmark_seed": 20261231,
+  "benchmark_cells": 600,
+  "benchmark_label_counts": {
+    "Hepatocyte": 100,
+    "Endothelial": 100,
+    "Cholangiocyte": 100,
+    "Kupffer": 100,
+    "T/NK-cell": 100,
+    "B-cell": 100
+  },
+  "benchmark_donor_counts": {
+    "C41_P3TLH": 129,
+    "C39_P2TLH": 128,
+    "C43_P5TLH": 128,
+    "C42_P4TLH": 116,
+    "C37_P1TLH": 99
+  },
+  "full_transcriptome_role": "third complete transcriptome tissue"
+}

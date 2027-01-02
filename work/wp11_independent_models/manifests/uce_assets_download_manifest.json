@@ -1,0 +1,46 @@
+[
+  {
+    "remote": "uce/4layer_model.torch",
+    "local": "F:\\20270101\u6295\u7a3f\u751f\u4fe1\u6742\u5fd7\\work\\models\\UCE_helical\\uce\\4layer_model.torch",
+    "bytes": 3403514339,
+    "etag": "\"f13df0756c3a28f146a562abcbeecf9b-406\"",
+    "sha256": "acb28f3f0a1d803e4a4ffe891b9bab38bf93c84762dc06b2452f0d515da91560",
+    "status": "already_complete"
+  },
+  {
+    "remote": "uce/all_tokens.torch",
+    "local": "F:\\20270101\u6295\u7a3f\u751f\u4fe1\u6742\u5fd7\\work\\models\\UCE_helical\\uce\\all_tokens.torch",
+    "bytes": 2979205876,
+    "etag": "\"e4ac187eae9d83cbc6e14082cbb2436d-356\"",
+    "sha256": "07397ab3828502fb7d0bab658125c47f145f989f384db8f55fe106f6826b2a54",
+    "seconds": 540.9,
+    "status": "downloaded"
+  },
+  {
+    "remote": "uce/species_chrom.csv",
+    "local": "F:\\20270101\u6295\u7a3f\u751f\u4fe1\u6742\u5fd7\\work\\models\\UCE_helical\\uce\\species_chrom.csv",
+    "bytes": 4097781,
+    "etag": "\"42a9b5871b1ed955fd05414b3ab89081\"",
+    "sha256": "a9e801829ffaf05b5d7e6c6ef12404326cf6796ad561ad62ce701884f07969f5",
+    "seconds": 4.37,
+    "status": "downloaded"
+  },
+  {
+    "remote": "uce/species_offsets.json",
+    "local": "F:\\20270101\u6295\u7a3f\u751f\u4fe1\u6742\u5fd7\\work\\models\\UCE_helical\\uce\\species_offsets.json",
+    "bytes": 156,
+    "etag": "\"23bd81886e7ea3d2ad330a2593be57d8\"",
+    "sha256": "889c8fe72def6ed458a2cebe68e6c68984fbba0b366d41bdb771cf877a59f151",
+    "seconds": 0.75,
+    "status": "downloaded"
+  },
+  {
+    "remote": "uce/protein_embeddings/Homo_sapiens.GRCh38.gene_symbol_to_embedding_ESM2.pt",
+    "local": "F:\\20270101\u6295\u7a3f\u751f\u4fe1\u6742\u5fd7\\work\\models\\UCE_helical\\uce\\protein_embeddings\\Homo_sapiens.GRCh38.gene_symbol_to_embedding_ESM2.pt",
+    "bytes": 410886729,
+    "etag": "\"78a3374d60e041c36cfdd299702339d2-49\"",
+    "sha256": "a210e1cc7901513999b2bca3836ba9e2f203cd008be4e9a9d6412a2267de9748",
+    "seconds": 261.02,
+    "status": "downloaded"
+  }
+]
