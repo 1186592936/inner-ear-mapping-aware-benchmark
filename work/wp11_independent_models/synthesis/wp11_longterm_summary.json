@@ -1,0 +1,117 @@
+{
+  "status": "completed",
+  "frozen_reference_version": "v28",
+  "manuscript_source": "v30",
+  "target_manuscript": "v31",
+  "new_independent_model_families_completed": 3,
+  "new_families": [
+    "scFoundation",
+    "scBERT",
+    "UCE-4layer"
+  ],
+  "total_frozen_checkpoints": 8,
+  "total_model_families": 5,
+  "new_family_gse_cells": 1677,
+  "third_complete_transcriptome_tissue": {
+    "dataset": "MacParland et al. human liver CELLxGENE asset",
+    "source_url": "https://datasets.cellxgene.cziscience.com/9681a962-f2d0-4d53-8127-7ac87f2bd799.h5ad",
+    "source_path": "F:\\20270101\u6295\u7a3f\u751f\u4fe1\u6742\u5fd7\\work\\data\\external_cross_organ\\liver_macparland_8444.h5ad",
+    "source_bytes": 65380528,
+    "source_sha256": "9d9c24983830f1948033c4fcf0c139e735e35e05db50e3778f64c7f8b3db7bee",
+    "n_cells": 8444,
+    "n_genes": 32088,
+    "raw_integer_counts": true,
+    "label_column": "BroadCellType",
+    "donor_column": "donor_id",
+    "n_donors": 5,
+    "author_label_counts_full": {
+      "Hepatocyte": 3498,
+      "T/NK-cell": 2306,
+      "Kupffer": 1148,
+      "Endothelial": 879,
+      "B-cell": 419,
+      "Cholangiocyte": 121,
+      "Erythroid": 53,
+      "Stellate": 20
+    },
+    "admissible_classes_ge100": [
+      "B-cell",
+      "Cholangiocyte",
+      "Endothelial",
+      "Hepatocyte",
+      "Kupffer",
+      "T/NK-cell"
+    ],
+    "benchmark_sampling": "round-robin donor-stratified; up to 100 cells per broad class",
+    "benchmark_seed": 20261231,
+    "benchmark_cells": 600,
+    "benchmark_label_counts": {
+      "Hepatocyte": 100,
+      "Endothelial": 100,
+      "Cholangiocyte": 100,
+      "Kupffer": 100,
+      "T/NK-cell": 100,
+      "B-cell": 100
+    },
+    "benchmark_donor_counts": {
+      "C41_P3TLH": 129,
+      "C39_P2TLH": 128,
+      "C43_P5TLH": 128,
+      "C42_P4TLH": 116,
+      "C37_P1TLH": 99
+    },
+    "full_transcriptome_role": "third complete transcriptome tissue"
+  },
+  "liver_benchmark_cells": 600,
+  "independent_environment_recomputation": {
+    "scFoundation_gse": "exact match for all four reported metrics",
+    "scFoundation_liver": "exact match for both reported metrics",
+    "UCE_gse": "exact match for all four reported metrics",
+    "UCE_liver": "exact match for both reported metrics"
+  },
+  "models": {
+    "scFoundation": {
+      "dataset": "GSE207817_raw_UMI",
+      "model_family": "scFoundation",
+      "model_repository": "genbio-ai/scFoundation",
+      "model_commit": "cb434153a1acfacd215eefc956ea445f7cc39cc3",
+      "checkpoint_sha256": "9f40bf324d3d0084c4b288d06f5af4fddd12206e2a3f022551d12e89e33a0ea9",
+      "embedding_dimension": 3072,
+      "cells": 1677,
+      "workers": 12,
+      "threads_per_worker": 2,
+      "all_finite": true,
+      "embeddings": "F:\\20270101\u6295\u7a3f\u751f\u4fe1\u6742\u5fd7\\work\\wp11_independent_models\\scfoundation\\gse207817_raw\\embeddings.npy"
+    },
+    "scBERT": {
+      "dataset": "GSE207817_raw_UMI",
+      "model_family": "scBERT",
+      "model_repository": "btraven/scbert-panglao-pretrain",
+      "model_commit": "cbf8b4eb68bb3a17dce9aad7250b5d027fe1f2b6",
+      "checkpoint_sha256": "aa27109136580b24a1b985f63d0ba31f22490d09e71b13d1793cbff38619dfe3",
+      "vocabulary_repository": "kaichenxu/cape_scbert",
+      "vocabulary_commit": "88256813cc7cdd241c02798c35b6477369f883c0",
+      "embedding_dimension": 400,
+      "cells": 1677,
+      "workers": 24,
+      "threads_per_worker": 1,
+      "all_finite": true,
+      "embeddings": "F:\\20270101\u6295\u7a3f\u751f\u4fe1\u6742\u5fd7\\work\\wp11_independent_models\\scbert\\gse207817_raw\\embeddings.npy"
+    },
+    "UCE": {
+      "dataset": "GSE207817_raw_UMI",
+      "model_family": "UCE",
+      "model_name": "4layer_model",
+      "model_assets": "Helical public S3 mirror of official UCE assets",
+      "model_sha256": "acb28f3f0a1d803e4a4ffe891b9bab38bf93c84762dc06b2452f0d515da91560",
+      "token_sha256": "07397ab3828502fb7d0bab658125c47f145f989f384db8f55fe106f6826b2a54",
+      "protein_embedding_sha256": "a210e1cc7901513999b2bca3836ba9e2f203cd008be4e9a9d6412a2267de9748",
+      "embedding_dimension": 1280,
+      "cells": 1677,
+      "workers": 8,
+      "threads_per_worker": 3,
+      "all_finite": true,
+      "embeddings": "F:\\20270101\u6295\u7a3f\u751f\u4fe1\u6742\u5fd7\\work\\wp11_independent_models\\uce\\gse207817_raw\\embeddings.npy"
+    }
+  }
+}

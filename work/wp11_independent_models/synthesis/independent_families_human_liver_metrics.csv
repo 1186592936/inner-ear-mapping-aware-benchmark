@@ -1,0 +1,7 @@
+model,family,random_percent,leave_donor_percent
+HVG-KNN,Conventional,87.66666666666669,86.49999999999999
+HVG-logistic,Conventional,92.0,89.83333333333333
+PCA50-HVG-logistic,Conventional,93.0,90.5
+UCE,UCE,94.16666666666664,90.33333333333331
+scBERT,scBERT,70.5,67.16666666666667
+scFoundation,scFoundation,94.33333333333334,90.66666666666669

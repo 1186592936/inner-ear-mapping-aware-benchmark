@@ -10,6 +10,46 @@ The repository contains analysis code, configuration, benchmark tables, checksum
 The `figures_schematics/` directory contains the editable draw.io sources and rendered previews for the technical roadmap and graphical abstract.
 The figure palette follows a reference-guided yellow–orange–wine–purple–cyan–green system; every figure label remains black or white.
 
+## v0.4.0 benchmark extension: independent families and third tissue
+
+The 2027-01-02 benchmark extension adds three independent model families on
+the same 1,677 GSE207817 raw-UMI human utricle cells:
+
+- scFoundation official public checkpoint (`genbio-ai/scFoundation`);
+- scBERT byte-identical community checkpoint with documented upstream
+  authentication boundary;
+- UCE 4-layer official assets mirrored by Helical, with official byte sizes.
+
+Eight frozen checkpoints now span five model families: Geneformer, scGPT,
+scFoundation, scBERT and UCE. A third complete raw-count transcriptome is
+provided by 8,444 CELLxGENE human liver cells and 32,088 genes from five
+donors. Six author-defined broad classes enter a donor-balanced 600-cell
+benchmark.
+
+The extension adds scripts, hashes, checkpoint provenance, exact-split
+metrics, paired cell-bootstrap tables, visibility summaries and Figure 7
+source data under `scripts/wp11_*`,
+`work/wp11_independent_models/` and `outputs/wp11_figures/`. Independent
+clean-environment recomputation exactly reproduced all four GSE207817
+metrics and both liver metrics for scFoundation and UCE.
+
+Key frozen-transfer results on GSE207817 raw UMIs are:
+
+| Model | Random BA (%) | Leave-sample BA (%) |
+|---|---:|---:|
+| Geneformer-V2-104M | 89.09 | 87.21 |
+| scGPT whole-human | 82.01 | 77.66 |
+| scFoundation | 93.24 | 89.27 |
+| scBERT frozen encoding | 64.18 | 60.37 |
+| UCE 4-layer | 85.44 | 83.05 |
+| HVG-logistic | 94.30 | 93.31 |
+| scANVI | 94.46 | 91.89 |
+
+On human liver, scFoundation reached 94.33%/90.67% under
+random/leave-donor evaluation; UCE reached 94.17%/90.33%. These values
+bounded the independent-family gains by strong conventional baselines and
+kept the manuscript's audit-standard positioning.
+
 ## One-line report generation
 
 Run the bundled, deterministic standard test set after installation:

@@ -1,16 +1,21 @@
 {
-  "release_version": "0.3.0",
-  "frozen_date": "2027-01-01",
+  "release_version": "0.4.0",
+  "software_version": "0.3.0",
+  "frozen_date": "2027-01-02",
   "benchmark_tables": 89,
   "models_hashed": 16,
   "license": "MIT for MAFM-Audit software; public data and model weights retain source terms",
   "report_schema": "mafm-audit-report/1.0",
   "zenodo_concept_doi": "10.5281/zenodo.25692986",
-  "zenodo_version_doi": "10.5281/zenodo.25871017",
+  "zenodo_previous_version_doi": "10.5281/zenodo.25871017",
   "checkpoint_count": 5,
   "checkpoint_families": 2,
   "clean_environment_checksum_files": 58,
   "unit_tests": 4,
   "bundled_demo_command": "mafm-audit demo --output report-demo",
-  "environment_manifest": true
+  "environment_manifest": true,
+  "benchmark_extension": "eight-checkpoints-five-families-three-complete-transcriptomes",
+  "independent_families_added": ["scFoundation", "scBERT", "UCE-4layer"],
+  "third_complete_tissue": "human liver",
+  "independent_environment_recomputed": ["scFoundation", "UCE"]
 }
